@@ -2,15 +2,17 @@
 
 **A portable stereo headphone amplifier built around two horizontal JAN 6418 valves.**
 
-**E01 / P02 · engineering preview.** The routed PCB, simulation and matching outline model are here. Print only the inert mechanical study. **Do not fabricate or power the electronics.** Protection, battery and enclosure checks remain open.
+**E02 / P03 · engineering preview.** Power cutoff, fault latch, two series relays and a shell with a switch opening. The plastic fit kit is the only build released for trial. **Do not order, energize or connect headphones.**
 
-[Build record](BUILD.md) · [Circuit and simulation report](electronics/E01/) · [Printable P02 kit](mechanical/P02/) · [Schematic PDF](electronics/E01/checks/schematic.pdf) · [BOM review](electronics/E01/BOM-review.csv) · [Safety](SAFETY.md)
+[Build record](BUILD.md) · [Engineering report](electronics/E02/) · [Portugal sourcing](electronics/E02/SOURCING.md) · [P03 print kit](mechanical/P03/) · [Schematic PDF](electronics/E02/checks/schematic.pdf) · [Safety](SAFETY.md)
 
-![P02 exploded dimensional model](mechanical/P02/exploded.png)
+![P03 plastic fit model](mechanical/P03/exploded.png)
 
-The 142 × 52 mm L-shaped board keeps the audio connectors at the wide end and USB power at the opposite end. The 148 × 64 × 30 mm shell tests that new outline. The board in the illustration is a printed gauge, not a populated assembly.
+The 142 × 52 mm L-shaped board keeps the audio controls at one end and USB power at the other. The 148 × 64 mm shell has a raised central section for the output capacitors. Green and gold parts in the illustration are inert gauges. The original viewer below shows the styling concept, not production hardware.
 
-![E01 board front](electronics/E01/checks/plot-top.png)
+![E02 front legend and pad openings](electronics/E02/checks/front.png)
+
+[Previous electronics E01](electronics/E01/) · [Earlier fit model P02](mechanical/P02/) — not interchangeable with E02/P03.
 
 ## Archive · P01 styling concept and original fit kit
 

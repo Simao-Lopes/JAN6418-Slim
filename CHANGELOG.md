@@ -1,5 +1,11 @@
 # Changes
 
+## E02 / P03 · engineering preview
+
+- Added amplifier UV cutoff, switched logic feed, armed fault memory, peak window and second series relay. No listening release.
+- Replayed ERC, DRC, pin comparison, CAD, audio deck and 14 numeric tables from a clean archive.
+- Added switch aperture, taller capacitor clearance, restrained cover, collar coupons and keyed plastic dummy. E01 and P02 preserved.
+
 ## E01 / P02 · engineering preview
 
 - Added a routed L-board, component register, KiCad libraries, test scripts, review plots and assembly maps.
