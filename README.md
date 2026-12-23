@@ -2,6 +2,8 @@
 
 **E05 / P07 · one PCB, one fixed holder, tool-free battery access**
 
+**Assembly blocked.** [Battery isolation experiment](electronics/Interlock-study/) · [E05 assembly cost model only](Build-files/E05-JLC-quote/). The experimental circuit is not in the fabrication files.
+
 Simão Lopes’s original JAN6418 design, developed further with AI assistance. The two valves stay horizontal. The rectangular board carries the Keystone 1043 with onboard cell protection circuitry behind the sliding lid. No battery cable or removable carrier.
 
 [Flexible collar trial](Build-files/Slim-P07-collars.3mf) · [Case 3MF](Build-files/Slim-P07-case.3mf) · [Print the pin gauge first](Build-files/Slim-P07-gauges.3mf) · [PCB ZIP for DFM only](Build-files/Slim-E05-bare-PCB.zip) · [Shop notes](Build-files/) · [KiCad & test report](electronics/E05/) · [Assembly trial](mechanical/P07/)
