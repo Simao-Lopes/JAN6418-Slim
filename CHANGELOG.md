@@ -1,5 +1,11 @@
 # Changes
 
+## E01 / P02 · engineering preview
+
+- Added a routed L-board, component register, KiCad libraries, test scripts, review plots and assembly maps.
+- Recomputed boost peak with the candidate inductor tolerance. Replayed the deck and 12 numeric result tables from a clean archive.
+- Added a parametric shell and measured-outline fit gauges, build sequence and explicit power, protection and mechanical blockers. P01 preserved.
+
 ## v0.1.0 · 2026-12-23 · P01 unpowered fit study
 
 - Preserved the original six-view Slim concept and offline viewer, with rebuildable source.

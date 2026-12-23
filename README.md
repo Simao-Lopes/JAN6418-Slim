@@ -2,13 +2,25 @@
 
 **A portable stereo headphone amplifier built around two horizontal JAN 6418 valves.**
 
+**E01 / P02 · engineering preview.** The routed PCB, simulation and matching outline model are here. Print only the inert mechanical study. **Do not fabricate or power the electronics.** Protection, battery and enclosure checks remain open.
+
+[Build record](BUILD.md) · [Circuit and simulation report](electronics/E01/) · [Printable P02 kit](mechanical/P02/) · [Schematic PDF](electronics/E01/checks/schematic.pdf) · [BOM review](electronics/E01/BOM-review.csv) · [Safety](SAFETY.md)
+
+![P02 exploded dimensional model](mechanical/P02/exploded.png)
+
+The 142 × 52 mm L-shaped board keeps the audio connectors at the wide end and USB power at the opposite end. The 148 × 64 × 30 mm shell tests that new outline. The board in the illustration is a printed gauge, not a populated assembly.
+
+![E01 board front](electronics/E01/checks/plot-top.png)
+
+## Archive · P01 styling concept and original fit kit
+
 [Print the fit model](mechanical/README.md) · [Download P01](https://github.com/Simao-Lopes/JAN6418-Slim/releases/tag/v0.1.0) · [Explore in 3D](viewer/Slim.html) · [Engineering record](electronics/README.md) · [Report a fit issue](https://github.com/Simao-Lopes/JAN6418-Slim/issues/new)
 
 ![Industrial design concept: charcoal shell, slotted windows and brass control](viewer/view0.png)
 
 > **P01 is an unpowered fit prototype.** You can print and assemble it today. It contains plastic stand-ins, not a working circuit. Do not put a battery, glass valves or electronics in this print. The earlier square R04 board does not fit.
 
-## Why Slim?
+### P01 design brief
 
 A volume control between two audio jacks. Two valves lying flat where you can see them. One accessible battery bay, instead of a second storey under the board. The challenge is to keep all three without routing a switching converter beside a sensitive valve grid.
 
@@ -20,7 +32,7 @@ A volume control between two audio jacks. Two valves lying flat where you can se
 | Removable 18650 and USB-C power | Service-access mockup only; loose-cell electrical design not released |
 | Ordinary wired headphones | 32 Ω primary design load; predecessor simulation only |
 
-## Start here
+### Reproduce P01
 
 1. Download **JAN6418-Slim-P01.zip** from the [prerelease](https://github.com/Simao-Lopes/JAN6418-Slim/releases/tag/v0.1.0). No CAD software needed to print.
 2. Open `viewer/Slim.html` locally in a WebGL browser. Drag to orbit and scroll to zoom. GitHub displays source, not the live viewer.

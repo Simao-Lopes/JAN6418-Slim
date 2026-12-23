@@ -1,0 +1,30 @@
+# Build record · E01 electronics / P02 case
+
+**Only the plastic fit model is ready to try. Do not order the PCB, populate, energize, charge or connect headphones.** This is a staged engineering build record. A clean rules check is not a functional, lithium or hearing-safety test.
+
+## Start now
+
+- [Print the inert P02 kit](mechanical/P02/README.md). Check how the long board, front panel, two horizontal tubes and side bay fit. Never put a loose 18650 in this shell.
+- Open [Slim-E01](electronics/E01/Slim-E01.kicad_pro) in KiCad 10.0.8, or read the [schematic PDF](electronics/E01/checks/schematic.pdf). Keep the adjacent local libraries. See [electrical report, simulations and reproduction commands](electronics/E01/README.md).
+- [BOM](electronics/E01/BOM-review.csv) groups 127 references into 57 lines including 11 printed test pads. [Circuit register](electronics/E01/circuit.csv) gives every pad net. [Front](electronics/E01/checks/assembly-F.png) and [back](electronics/E01/checks/assembly-B.png) reference drawings are viewed from their own side. They are not polarity guides. Do not send placements to an assembler without reviewing rotations, origins and tape orientation.
+
+## Before ordering: unresolved design items
+
+|Item|Required evidence or design change|
+|---|---|
+|Output protection|K1 is normally disconnected but self-retries. A forced abrupt driver collapse gave up to 5.772 mJ in the model. A separate sustained ±6 V fault at 4.4 V VIN with a 6 ms assumed release gave about 12 mJ into 32 Ω. Neither is a safe limit. Resolve rapid mute/rail hold-up, persistent-fault lockout and loss of isolation with a stuck contact. Repeat timing analysis and require measured voltage, current and pulse energy against independently set driver and hearing limits.|
+|Power|U8 mutes but does not stop battery discharge. Add and verify routine low-voltage disconnect with hysteresis and restart control. Validate boost compensation, inrush, charger thermal behavior, input protection, USB source current and power transitions. J3 is dedicated 5 V power, not a DAC or negotiated PD input.|
+|Cell|One protected 1S pack with matched NTC is the candidate, not an ordinary bare cylinder. J4 XH 2.50 mm: 1 BAT+, 2 TS, 3 return. Require pack drawing, verified connector view, TS curve, keyed polarity, fault protection, strain relief, enclosure and independent Li-ion/thermal review. No adapter or bypass for stored cells.|
+|Switch|SW1 is only a PH 2 mm header, 1 SYS to 2 VIN. Still need a rated maintained SPST switch, matching two-contact harness, wire and overcurrent review, panel opening and service loop. Off does not isolate USB charging.|
+|Fit and procurement|Freeze exact MPNs for every TBD, effective biased capacitance, ripple, height, temperature and stock delivered to Portugal. Include knob, plug barrels, panel hardware, silicone supports, insulation and hatch retention. Validate against physical samples before committing CAD.|
+|PCB process|Confirm four-layer stack, tolerances, drill and slot capabilities, routed inside corner, thermal-via fill/cap under U7, stencil and double-sided assembly process. Check all Gerbers against drill overlays independently. Review ignored KiCad categories. No vendor approval or production ZIP.|
+
+## Assembly sequence for a future qualified prototype
+
+1. Independently cross-check all footprints with 1:1 drawings and samples. J1 source and J2 phones: sleeve ground, tip left, ring right. [Alps RK09712200HA drawing](https://tech.alpsalpine.com/cms.media/product_catalog_rv_01_rk097_en_d953249ce7.pdf): check both gangs with a meter **before soldering**. At CCW, wipers 2/5 must approach ground pads 3/6; at CW they must approach 1/4. Revise copper if reversed. Verify shaft, thread and knob engagement.
+2. Plan two-sided paste and reflow with the assembler. Inspect U7 exposed pad, pin 1, ground and USB fine pitch under magnification and use inspection appropriate to hidden joints. Check rear U8/U9/U10, Q1, R71 = 12 kΩ and diode orientation. D1 cathode RAW, D2 cathode CHG, [D3](https://www.diodes.com/datasheet/download/1N4148W.pdf) cathode CLAMP. Do not infer polarity from color on the maps.
+3. Fit through-hole parts only after checking fit. Radial capacitor pad 1 positive; C12 positive LSUM, C11 positive RSUM, negatives LAC/RAC respectively, not ground. Check K1 A1 RAW, A2 COIL, 11–12 and 21–22 closed at rest, 11–14 and 21–24 open. Check rails for shorts and all accessible metal for isolation. Leave glass and pack out.
+4. After independent review, a qualified bench setup needs a current-limited battery simulator, dummy filaments, resistive stereo loads, DMM, oscilloscope, signal source, analyzer and temperature probes. No actual pack, headphones or live-cell fault injection. Record limits and abort criteria before powering. Stop on excess current, heat, oscillation, overshoot, chatter or lost isolation.
+5. DC checks: TP7 common; TP9 RAW ≈12 V, TP10 AV slightly lower, TP11 MID ≈6 V, TP8 HEAT ≈1.8 V. With 125 Ω dummy filaments between pins 5 and 3 of each valve location, measure TP8 to TP1 and separately TP8 to TP4: ≈1.24 V each, not 1.8 V. No bias trim. Check cold surge independently. TP2/5 are plates; TP3/6 are pre-relay, not protected jack outputs.
+6. Only after rail checks and verified support geometry: power down and discharge. Check the lead-one dot and datasheet, support glass horizontally without stressing seals and use compliant restraints. Compare plate bias with the model; check ringing by controlled mechanical excitation. Inspect enclosure clearances with all parts present.
+7. On dummy loads capture both sides of K1 during startup, repeated cycling, source removal, insertion, both fault polarities, brownout and recovery. Sweep audio level and frequency into 32/80/300 Ω, including capacitive leads. Measure DC, gain tracking, THD+N, noise, stability, clipping and temperatures in the closed case. Record traces in the [test log](bench.csv). Battery and listening tests remain separate independent review decisions.

@@ -2,3 +2,4 @@
 *.stl binary
 *.png binary
 *.step binary
+electronics/E01/plot-review-only/* binary
