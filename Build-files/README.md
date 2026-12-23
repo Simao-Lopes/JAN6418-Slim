@@ -1,5 +1,7 @@
 # Slim · prototype files
 
+**[P04 click-in cradle trial](Slim-P04-cradle-trial.3mf)** · [Instructions](../mechanical/P04/). Tool-free sliding door and snap seats for a keyed plastic dummy only. Not a powered battery holder. P03 remains available below.
+
 Use **Download raw file** on GitHub. Do not send the whole repository or the E01 plots. E02 and P03 correspond to source commit `259875d`. No board or case geometry changed in this packaging step.
 
 | File | Destination | What it contains |
