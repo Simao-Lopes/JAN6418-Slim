@@ -1,3 +1,7 @@
+**E06 review only. No assembly release.** [Current design and faults](electronics/E06/). P07 lacks switch hardware.
+
+## Previous revisions
+
 # E05 / P07 build record
 
 Start with the [unpowered 1:1 pin and enclosure trial](mechanical/P07/). See [current PCB, BOM and safety gates](electronics/E05/) and [downloads](Build-files/). The E02 wiring and pack procedure below does **not** apply to E05. Do not populate F1, charge, power or listen.

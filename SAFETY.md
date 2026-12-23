@@ -1,3 +1,7 @@
+**E06 review only. No assembly release.** [Current design and faults](electronics/E06/). P07 lacks switch hardware.
+
+## Previous revisions
+
 # Safety boundary
 
 E05/P07 is an **unpowered fit study**, not a released lithium product. Keep F1 open. No USB, live cells, real valves in plastic gauges or headphones. F1 does not isolate USB. Do not use unidentified storage cells. Require qualified independent lithium and thermal review and [all E05 gates](electronics/E05/) before powered use.

@@ -1,3 +1,9 @@
+# E06 · review only
+
+[DFM ZIP](Slim-E06-bare-PCB.zip) · [Quote inputs](E06-JLC-quote/) · [Test record](../electronics/E06/). No order. Four layers, same process and U7 via fill requirements as E05 below. Gerbonara imported 9 graphic layers, 233 plated features and 5 NPTH with G90 header warnings. Four routed screw circles on GM1. Do not mix revisions. P07 lacks SW2/SW3.
+
+## Archive
+
 # Slim · E05 / P07
 
 [Board ZIP](Slim-E05-bare-PCB.zip) · [Flexible collar trial](Slim-P07-collars.3mf) · [Case 3MF](Slim-P07-case.3mf) · [Gauge 3MF](Slim-P07-gauges.3mf) · [Test report](../electronics/E05/) · [Fit instructions](../mechanical/P07/)

@@ -1,4 +1,9 @@
-# JAN6418 Slim
+# JAN6418 Slim · E06 engineering review
+
+**Not for manufacture, assembly, power or charging.** On-board interlock circuit, unaltered PCB mounts. The P07 plastic trial lacks the required switch hardware. [E06 changes and simulation](electronics/E06/) · [Assembly pricing only](Build-files/E06-JLC-quote/)
+
+## Archive · E05 and earlier
+
 
 **E05 / P07 · one PCB, one fixed holder, tool-free battery access**
 
