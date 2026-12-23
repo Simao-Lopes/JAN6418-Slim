@@ -1,17 +1,17 @@
 # JAN6418 Slim
 
-**E04 / P06 · one PCB, one fixed holder, tool-free battery access**
+**E05 / P07 · one PCB, one fixed holder, tool-free battery access**
 
 Simão Lopes’s original JAN6418 design, developed further with AI assistance. The two valves stay horizontal. The rectangular board carries the Keystone 1043 with onboard cell protection circuitry behind the sliding lid. No battery cable or removable carrier.
 
-[Case 3MF](Build-files/Slim-P06-case.3mf) · [Print the pin gauge first](Build-files/Slim-P06-gauges.3mf) · [PCB ZIP for DFM only](Build-files/Slim-E04-bare-PCB.zip) · [Shop notes](Build-files/) · [KiCad & test report](electronics/E04/) · [Assembly trial](mechanical/P06/)
+[Flexible collar trial](Build-files/Slim-P07-collars.3mf) · [Case 3MF](Build-files/Slim-P07-case.3mf) · [Print the pin gauge first](Build-files/Slim-P07-gauges.3mf) · [PCB ZIP for DFM only](Build-files/Slim-E05-bare-PCB.zip) · [Shop notes](Build-files/) · [KiCad & test report](electronics/E05/) · [Assembly trial](mechanical/P07/)
 
-**Unpowered fit trial only.** F1 intentionally open. No board order, battery, charging or listening clearance. Nominal audio simulation B; system unrated. Requires cell-specific, thermal, fault and physical validation.
+**Unpowered fit trial only.** **Residual charge can cause a high reverse insertion pulse in simulation.** F1 intentionally open. No board order, battery, charging or listening clearance. Nominal audio simulation B; system unrated. Requires cell-specific, thermal, fault and physical validation.
 
-![E04 and P06 fit concept](mechanical/P06/assembled.png)
+![P06 style reference](mechanical/P06/assembled.png)
 
 
-[Previous revision E03](electronics/E03/) · [P05](mechanical/P05/) — protected-cell study only.
+[Older revision E03](electronics/E03/) · [P05](mechanical/P05/) — protected-cell study only.
 
 ## Archive · E02 wired pack and P03 case
 

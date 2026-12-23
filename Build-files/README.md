@@ -1,13 +1,13 @@
-# Slim · E04 / P06
+# Slim · E05 / P07
 
-[Board ZIP](Slim-E04-bare-PCB.zip) · [Case 3MF](Slim-P06-case.3mf) · [Gauge 3MF](Slim-P06-gauges.3mf) · [Test report](../electronics/E04/) · [Fit instructions](../mechanical/P06/)
+[Board ZIP](Slim-E05-bare-PCB.zip) · [Flexible collar trial](Slim-P07-collars.3mf) · [Case 3MF](Slim-P07-case.3mf) · [Gauge 3MF](Slim-P07-gauges.3mf) · [Test report](../electronics/E05/) · [Fit instructions](../mechanical/P07/)
 
-**Quote / DFM only.** Do not order or power. F1 open. Use the E04 ZIP alone for board review, not E02 or E03. Single rectangular 142 × 52 mm, proposed FR-4 1.6 mm, four layers GTL / G1 / G2 / GBL, 1 oz outer and 0.5 oz inner, ENIG, mask and silk both sides. GM1 outline centerline **including four Ø2.4 mm nonplated internal routed screw cutouts, additional to the five NPTH drills**, separate absolute metric PTH and NPTH. No paste or assembly order. Confirm shop stack and tolerances.
+**Quote / DFM only.** Do not order or power. F1 open. Use the E05 ZIP alone for board review, not E02 or E03. Single rectangular 142 × 52 mm, proposed FR-4 1.6 mm, four layers GTL / G1 / G2 / GBL, 1 oz outer and 0.5 oz inner, ENIG, mask and silk both sides. GM1 outline centerline **including four Ø2.4 mm nonplated internal routed screw cutouts, additional to the five NPTH drills**, separate absolute metric PTH and NPTH. No paste or assembly order. Confirm shop stack and tolerances.
 
-CAM: preserve ten plated G85 slots and five NPTH (two USB, three holder). Four Ø0.20 mm plated thermal holes in U7 exposed pad, PTH tool T1 tagged component drills, require explicit resin fill, planarization and copper cap. Confirm POFV with fabricator; never fill ordinary leads. KiCad 10.0.8 export, doubled CR normalized, ZIP CRC checked. Gerbonara imported nine graphic layers, 227 plated features and five NPTH, with G90 header-position warnings. Confirm drill alignment in shop preview. No submission made.
+CAM: preserve ten plated G85 slots and five NPTH (two USB, three holder). Four Ø0.20 mm plated thermal holes in U7 exposed pad, PTH tool T1 tagged component drills, require explicit resin fill, planarization and copper cap. Confirm POFV with fabricator; never fill ordinary leads. KiCad 10.0.8 export, doubled CR normalized, ZIP CRC checked. Gerbonara imported nine graphic layers, 226 plated features and five NPTH, with G90 header-position warnings. Confirm drill alignment in shop preview. No submission made.
 
 
-[Previous revision E03](../electronics/E03/) · [P05](../mechanical/P05/) — protected-cell study only.
+[Older revision E03](../electronics/E03/) · [P05](../mechanical/P05/) — protected-cell study only.
 
 ## Archive · older revisions, not interchangeable
 

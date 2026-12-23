@@ -1,9 +1,9 @@
-# E04 / P06 build record
+# E05 / P07 build record
 
-Start with the [unpowered 1:1 pin and enclosure trial](mechanical/P06/). See [current PCB, BOM and safety gates](electronics/E04/) and [downloads](Build-files/). The E02 wiring and pack procedure below does **not** apply to E04. Do not populate F1, charge, power or listen.
+Start with the [unpowered 1:1 pin and enclosure trial](mechanical/P07/). See [current PCB, BOM and safety gates](electronics/E05/) and [downloads](Build-files/). The E02 wiring and pack procedure below does **not** apply to E05. Do not populate F1, charge, power or listen.
 
 
-[Previous revision E03](electronics/E03/) · [P05](mechanical/P05/) — protected-cell study only.
+[Older revision E03](electronics/E03/) · [P05](mechanical/P05/) — protected-cell study only.
 
 ## Archive · E02 / P03
 
