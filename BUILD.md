@@ -1,3 +1,9 @@
+# JAN6418 Slim · E07 | Manufacturing review
+
+**HOLD — do not order or energize.** [E07 D1 correction and remaining faults](electronics/E07/) · [JLCPCB pricing files](Build-files/E07-JLC-quote/). E06 has a diode package mismatch. Case P07 remains an inert trial.
+
+## Archive
+
 **E06 review only. No assembly release.** [Current design and faults](electronics/E06/). P07 lacks switch hardware.
 
 ## Previous revisions

@@ -1,0 +1,143 @@
+Reference,Comment,Package,Part page,Restrictions
+J3,GCT USB4105 suffix TBD,USB,,Verify exact suffix / pinout / availability
+R20,5k1 ohm 1% 125 mW min,0805,,1% 125 mW min
+R21,5k1 ohm 1% 125 mW min,0805,,1% 125 mW min
+C20,2.2uF X7R 25 V; verify effective C under bias,1206,,X7R 25 V minimum; verify effective C under bias
+U7,BQ24074RGTR,VQFN-16-1EP,https://jlcpcb.com/partdetail/C54313,Verify exact suffix / pinout / availability
+C21,10uF X7R 25 V; verify effective C under bias,1206,,X7R 25 V minimum; verify effective C under bias
+C22,10uF X7R 25 V; verify effective C under bias,1206,,X7R 25 V minimum; verify effective C under bias
+C23,10uF X7R 25 V; verify effective C under bias,1206,,X7R 25 V minimum; verify effective C under bias
+C24,10uF X7R 25 V; verify effective C under bias,1206,,X7R 25 V minimum; verify effective C under bias
+C25,10uF X7R 25 V; verify effective C under bias,1206,,X7R 25 V minimum; verify effective C under bias
+R22,2k ohm 1% 125 mW min,0805,,1% 125 mW min
+R23,2k ohm 1% 125 mW min,0805,,1% 125 mW min
+R25,2k ohm 1% 125 mW min,0805,,1% 125 mW min
+R24,68k ohm 1% 125 mW min,0805,,1% 125 mW min
+R2,68k ohm 1% 125 mW min,0805,,1% 125 mW min
+R36,68k ohm 1% 125 mW min,0805,,1% 125 mW min
+R3,68k ohm 1% 125 mW min,0805,,1% 125 mW min
+R37,68k ohm 1% 125 mW min,0805,,1% 125 mW min
+D2,Low current indicator LED - color TBD,0805,,Verify exact suffix / pinout / availability
+U4,TPS61085PWR,TSSOP-8,https://jlcpcb.com/partdetail/C13505,Verify exact suffix / pinout / availability
+U6,TLV75518PDBVR,SOT-23-5,https://jlcpcb.com/partdetail/C2877863,Verify exact suffix / pinout / availability
+L1,SRN6045TA-3R3Y,SRN6045TA,https://jlcpcb.com/partdetail/C3221229,Verify exact suffix / pinout / availability
+R12,158k ohm 1% 125 mW min,0805,,1% 125 mW min
+R13,18k2 ohm 1% 125 mW min,0805,,1% 125 mW min
+D1,"PMEG2010AEJ,115",SOD-323F,https://jlcpcb.com/partdetail/C552818,Verify exact suffix / pinout / availability
+C26,1uF X7R 25 V; verify effective C under bias,1206,,X7R 25 V minimum; verify effective C under bias
+C29,1uF X7R 25 V; verify effective C under bias,1206,,X7R 25 V minimum; verify effective C under bias
+C27,100nF X7R 25 V; verify effective C under bias,0805,https://jlcpcb.com/partdetail/C1711,X7R 25 V minimum; verify effective C under bias
+C31,100nF X7R 25 V; verify effective C under bias,0805,https://jlcpcb.com/partdetail/C1711,X7R 25 V minimum; verify effective C under bias
+C32,100nF X7R 25 V; verify effective C under bias,0805,https://jlcpcb.com/partdetail/C1711,X7R 25 V minimum; verify effective C under bias
+C60,100nF X7R 25 V; verify effective C under bias,0805,https://jlcpcb.com/partdetail/C1711,X7R 25 V minimum; verify effective C under bias
+C61,100nF X7R 25 V; verify effective C under bias,0805,https://jlcpcb.com/partdetail/C1711,X7R 25 V minimum; verify effective C under bias
+C63,100nF X7R 25 V; verify effective C under bias,0805,https://jlcpcb.com/partdetail/C1711,X7R 25 V minimum; verify effective C under bias
+C80,100nF X7R 25 V; verify effective C under bias,0805,https://jlcpcb.com/partdetail/C1711,X7R 25 V minimum; verify effective C under bias
+C81,100nF X7R 25 V; verify effective C under bias,0805,https://jlcpcb.com/partdetail/C1711,X7R 25 V minimum; verify effective C under bias
+C82,100nF X7R 25 V; verify effective C under bias,0805,https://jlcpcb.com/partdetail/C1711,X7R 25 V minimum; verify effective C under bias
+C100,100nF X7R 25 V; verify effective C under bias,0805,https://jlcpcb.com/partdetail/C1711,X7R 25 V minimum; verify effective C under bias
+R26,47k ohm 1% 125 mW min,0805,,1% 125 mW min
+R62,47k ohm 1% 125 mW min,0805,,1% 125 mW min
+R84,47k ohm 1% 125 mW min,0805,,1% 125 mW min
+R102,47k ohm 1% 125 mW min,0805,,1% 125 mW min
+C28,1n6F C0G 50 V; 5% or better,0805,,C0G 50 V; 5% or better
+C30,4.7uF X7R 25 V; verify effective C under bias,1206,,X7R 25 V minimum; verify effective C under bias
+R11,4R7 ohm 1% 125 mW; verify pulse SOA before selection,0805,,1% 125 mW min; verify pulse SOA before selection
+R7,10k ohm 1% 125 mW min,0805,https://jlcpcb.com/partdetail/C17414,1% 125 mW min
+R8,10k ohm 1% 125 mW min,0805,https://jlcpcb.com/partdetail/C17414,1% 125 mW min
+R30,10k ohm 1% 125 mW min,0805,https://jlcpcb.com/partdetail/C17414,1% 125 mW min
+R34,10k ohm 1% 125 mW min,0805,https://jlcpcb.com/partdetail/C17414,1% 125 mW min
+R31,10k ohm 1% 125 mW min,0805,https://jlcpcb.com/partdetail/C17414,1% 125 mW min
+R35,10k ohm 1% 125 mW min,0805,https://jlcpcb.com/partdetail/C17414,1% 125 mW min
+R65,10k ohm 1% 125 mW min,0805,https://jlcpcb.com/partdetail/C17414,1% 125 mW min
+R83,10k ohm 1% 125 mW min,0805,https://jlcpcb.com/partdetail/C17414,1% 125 mW min
+R87,10k ohm 1% 125 mW min,0805,https://jlcpcb.com/partdetail/C17414,1% 125 mW min
+R103,10k ohm 1% 125 mW min,0805,https://jlcpcb.com/partdetail/C17414,1% 125 mW min
+C3,"4.7uF X7R 25 V; verify effective C under bias; nonpolar, measure distortion",1206,,"X7R 25 V minimum; verify effective C under bias; nonpolar, measure distortion"
+C6,"4.7uF X7R 25 V; verify effective C under bias; nonpolar, measure distortion",1206,,"X7R 25 V minimum; verify effective C under bias; nonpolar, measure distortion"
+R32,56 ohm 1% 125 mW min,0805,,1% 125 mW min
+R33,56 ohm 1% 125 mW min,0805,,1% 125 mW min
+R4,1k ohm 1% 125 mW min,0805,https://jlcpcb.com/partdetail/C17513,1% 125 mW min
+R14,1k ohm 1% 125 mW min,0805,https://jlcpcb.com/partdetail/C17513,1% 125 mW min
+C8,"1uF X7R 25 V; verify effective C under bias; nonpolar, measure distortion",1206,,"X7R 25 V minimum; verify effective C under bias; nonpolar, measure distortion"
+C7,"1uF X7R 25 V; verify effective C under bias; nonpolar, measure distortion",1206,,"X7R 25 V minimum; verify effective C under bias; nonpolar, measure distortion"
+R5,330k ohm 1% 125 mW min,0805,,1% 125 mW min
+R6,330k ohm 1% 125 mW min,0805,,1% 125 mW min
+U3,OPA1688IDR,SOIC-8,,Verify exact suffix / pinout / availability
+U5,OPA1688IDR,SOIC-8,,Verify exact suffix / pinout / availability
+R15,2R2 ohm 1% 125 mW min,0805,,1% 125 mW min
+R16,2R2 ohm 1% 125 mW min,0805,,1% 125 mW min
+R17,2R2 ohm 1% 125 mW min,0805,,1% 125 mW min
+R18,2R2 ohm 1% 125 mW min,0805,,1% 125 mW min
+R40,2k ohm 0.1% thin film 125 mW min,0805,,0.1% thin film 125 mW min
+R42,2k ohm 0.1% thin film 125 mW min,0805,,0.1% thin film 125 mW min
+R44,2k ohm 0.1% thin film 125 mW min,0805,,0.1% thin film 125 mW min
+R46,2k ohm 0.1% thin film 125 mW min,0805,,0.1% thin film 125 mW min
+R41,1k ohm 0.1% thin film 125 mW min,0805,,0.1% thin film 125 mW min
+R43,1k ohm 0.1% thin film 125 mW min,0805,,0.1% thin film 125 mW min
+R45,1k ohm 0.1% thin film 125 mW min,0805,,0.1% thin film 125 mW min
+R47,1k ohm 0.1% thin film 125 mW min,0805,,0.1% thin film 125 mW min
+C50,100pF C0G 50 V; 5% or better,0805,,C0G 50 V; 5% or better
+C51,100pF C0G 50 V; 5% or better,0805,,C0G 50 V; 5% or better
+C52,100pF C0G 50 V; 5% or better,0805,,C0G 50 V; 5% or better
+C53,100pF C0G 50 V; 5% or better,0805,,C0G 50 V; 5% or better
+R38,220 ohm 1% 125 mW; verify pulse SOA before selection,0805,,1% 125 mW min; verify pulse SOA before selection
+R39,220 ohm 1% 125 mW; verify pulse SOA before selection,0805,,1% 125 mW min; verify pulse SOA before selection
+C34,22pF C0G 50 V; 5% or better,0805,,C0G 50 V; 5% or better
+C35,22pF C0G 50 V; 5% or better,0805,,C0G 50 V; 5% or better
+U8,TPS3808EG01DBVR,SOT-23-6,https://jlcpcb.com/partdetail/C33144197,Verify exact suffix / pinout / availability
+U9,TPS3808EG01DBVR,SOT-23-6,https://jlcpcb.com/partdetail/C33144197,Verify exact suffix / pinout / availability
+U11,TPS3808EG01DBVR,SOT-23-6,https://jlcpcb.com/partdetail/C33144197,Verify exact suffix / pinout / availability
+R60,68k ohm 0.1% thin film 125 mW min,0805,,0.1% thin film 125 mW min
+R61,10k ohm 0.1% thin film 125 mW min,0805,,0.1% thin film 125 mW min
+R64,10k ohm 0.1% thin film 125 mW min,0805,,0.1% thin film 125 mW min
+R81,10k ohm 0.1% thin film 125 mW min,0805,,0.1% thin film 125 mW min
+R63,261k ohm 0.1% thin film 125 mW min,0805,,0.1% thin film 125 mW min
+C62,"1.5uF X7R 25 V; verify effective C under bias; low leakage, verify timing corners",1206,,"X7R 25 V minimum; verify effective C under bias; low leakage, verify timing corners"
+R66,100k ohm 1% 125 mW min,0805,,1% 125 mW min
+R85,100k ohm 1% 125 mW min,0805,,1% 125 mW min
+R104,100k ohm 1% 125 mW min,0805,,1% 125 mW min
+R67,680 ohm 1% 125 mW; verify pulse SOA before selection,0805,,1% 125 mW min; verify pulse SOA before selection
+R88,680 ohm 1% 125 mW; verify pulse SOA before selection,0805,,1% 125 mW min; verify pulse SOA before selection
+Q1,AO3400A,SOT-23,https://jlcpcb.com/partdetail/C20917,Verify exact suffix / pinout / availability
+Q3,AO3400A,SOT-23,https://jlcpcb.com/partdetail/C20917,Verify exact suffix / pinout / availability
+Q4,AO3400A,SOT-23,https://jlcpcb.com/partdetail/C20917,Verify exact suffix / pinout / availability
+Q5,AO3400A,SOT-23,https://jlcpcb.com/partdetail/C20917,Verify exact suffix / pinout / availability
+Q6,AO3400A,SOT-23,https://jlcpcb.com/partdetail/C20917,Verify exact suffix / pinout / availability
+Q7,AO3400A,SOT-23,https://jlcpcb.com/partdetail/C20917,Verify exact suffix / pinout / availability
+Q8,AO3400A,SOT-23,https://jlcpcb.com/partdetail/C20917,Verify exact suffix / pinout / availability
+Q10,AO3400A,SOT-23,https://jlcpcb.com/partdetail/C20917,Verify exact suffix / pinout / availability
+D3,1N4148W,SOD-123,https://jlcpcb.com/partdetail/C84367,Verify exact suffix / pinout / availability
+D4,1N4148W,SOD-123,https://jlcpcb.com/partdetail/C84367,Verify exact suffix / pinout / availability
+U10,TLV1704AIPWR,TSSOP-14,,Verify exact suffix / pinout / availability
+U13,TLV1704AIPWR,TSSOP-14,,Verify exact suffix / pinout / availability
+R70,100k ohm 0.1% thin film 125 mW min,0805,,0.1% thin film 125 mW min
+R72,100k ohm 0.1% thin film 125 mW min,0805,,0.1% thin film 125 mW min
+R90,100k ohm 0.1% thin film 125 mW min,0805,,0.1% thin film 125 mW min
+R92,100k ohm 0.1% thin film 125 mW min,0805,,0.1% thin film 125 mW min
+R93,100k ohm 0.1% thin film 125 mW min,0805,,0.1% thin film 125 mW min
+R96,100k ohm 0.1% thin film 125 mW min,0805,,0.1% thin film 125 mW min
+R71,12k ohm 0.1% thin film 125 mW min,0805,,0.1% thin film 125 mW min
+R73,1M ohm 0.1% thin film 125 mW min,0805,,0.1% thin film 125 mW min
+R74,1M ohm 0.1% thin film 125 mW min,0805,,0.1% thin film 125 mW min
+R75,1M ohm 0.1% thin film 125 mW min,0805,,0.1% thin film 125 mW min
+R76,1M ohm 0.1% thin film 125 mW min,0805,,0.1% thin film 125 mW min
+C64,"220nF X7R 25 V; verify effective C under bias; low leakage, verify timing corners",0805,,"X7R 25 V minimum; verify effective C under bias; low leakage, verify timing corners"
+C65,"220nF X7R 25 V; verify effective C under bias; low leakage, verify timing corners",0805,,"X7R 25 V minimum; verify effective C under bias; low leakage, verify timing corners"
+R80,78k7 ohm 0.1% thin film 125 mW min,0805,,0.1% thin film 125 mW min
+R82,680k ohm 0.1% thin film 125 mW min,0805,,0.1% thin film 125 mW min
+R86,1M ohm 1% 125 mW min,0805,,1% 125 mW min
+Q2,AO3401A,SOT-23,https://jlcpcb.com/partdetail/C15127,Verify exact suffix / pinout / availability
+Q9,AO3401A,SOT-23,https://jlcpcb.com/partdetail/C15127,Verify exact suffix / pinout / availability
+Q11,AO3401A,SOT-23,https://jlcpcb.com/partdetail/C15127,Verify exact suffix / pinout / availability
+U12,SN74HCS74PWR,TSSOP-14,https://jlcpcb.com/partdetail/C2866652,Verify exact suffix / pinout / availability
+R89,100 ohm 1% 125 mW min,0805,https://jlcpcb.com/partdetail/C17408,1% 125 mW min
+R91,56k ohm 0.1% thin film 125 mW min,0805,,0.1% thin film 125 mW min
+R94,150k ohm 0.1% thin film 125 mW min,0805,,0.1% thin film 125 mW min
+R97,150k ohm 0.1% thin film 125 mW min,0805,,0.1% thin film 125 mW min
+R95,300k ohm 0.1% thin film 125 mW min,0805,,0.1% thin film 125 mW min
+R98,300k ohm 0.1% thin film 125 mW min,0805,,0.1% thin film 125 mW min
+U14,BQ29728DSET,DSE6,,Verify exact suffix / pinout / availability
+R100,330 ohm 1% 125 mW min,0805,,1% 125 mW min
+R101,2k2 ohm 1% 125 mW min,0805,,1% 125 mW min
+C101,10nF X7R 25 V; verify effective C under bias,0805,https://jlcpcb.com/partdetail/C1710,X7R 25 V minimum; verify effective C under bias

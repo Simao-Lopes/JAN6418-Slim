@@ -1,0 +1,36 @@
+Reference,Value,Reason
+BT1,1043,Not SMT
+F1,2A HOLD OPEN,DNP - leave open
+TH1,103AT-2,Not SMT
+SW1,Power,Not SMT
+C10,220u,Not SMT
+C9,220u,Not SMT
+J1,SJ1-3513N,Not SMT
+J2,SJ1-3513N,Not SMT
+RV1,10k dual log,Not SMT
+U1,JAN6418,Not SMT
+U2,JAN6418,Not SMT
+C5,100u,Not SMT
+C40,100u,Not SMT
+C41,100u,Not SMT
+C15,100u,Not SMT
+C42,100u,Not SMT
+C43,100u,Not SMT
+C12,1500u,Not SMT
+C11,1500u,Not SMT
+TP1,test pad,PCB only
+TP2,test pad,PCB only
+TP3,test pad,PCB only
+TP4,test pad,PCB only
+TP5,test pad,PCB only
+TP6,test pad,PCB only
+TP7,test pad,PCB only
+TP8,test pad,PCB only
+TP9,test pad,PCB only
+TP10,test pad,PCB only
+TP11,test pad,PCB only
+K1,G6K-2P-Y DC12,Not SMT
+K2,G6K-2P-Y DC12,Not SMT
+SW2,Lid A NO,Lid contacts - bare pads for hand wiring only
+SW3,Lid B NO,Lid contacts - bare pads for hand wiring only
+J3,USB4105,Mixed mount; only included in plus-USB
