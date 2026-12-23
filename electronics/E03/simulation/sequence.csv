@@ -1,0 +1,13 @@
+step,SWRAW,qualified,good,armed,lock,enabled,gate,K1weld_isolated,K2weld_isolated
+off,0,0,False,False,False,False,False,True,True
+low,3.5,1,False,False,False,False,False,True,True
+warming,4,0,True,False,False,True,False,True,True
+play,4,1,True,True,False,True,True,False,False
+sag,3.5,1,True,True,False,True,True,False,False
+fault,3.5,0,True,True,True,False,False,True,True
+recovered,4,1,True,True,True,False,False,True,True
+reset,0,0,False,False,False,False,False,True,True
+play2,4,1,True,True,False,True,True,False,False
+cutoff,3,1,False,False,False,False,False,True,True
+bounce,3.5,1,False,False,False,False,False,True,True
+recharge,4,1,True,True,False,True,True,False,False

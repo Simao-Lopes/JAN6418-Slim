@@ -1,4 +1,8 @@
-# Build record · E02 electronics / P03 case
+# E03 / P05 build record
+
+Start with the [unpowered 1:1 pin and enclosure trial](mechanical/P05/). See [current PCB, BOM and safety gates](electronics/E03/) and [downloads](Build-files/). The E02 wiring and pack procedure below does **not** apply to E03. Do not populate F1, charge, power or listen.
+
+## Archive · E02 / P03
 
 **Only the plastic fit model is ready to try. Do not order the PCB, populate, energize, charge or connect headphones.** This is a staged engineering build record. A clean rules check is not a functional, lithium or hearing-safety test.
 

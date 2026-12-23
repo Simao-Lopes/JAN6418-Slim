@@ -5,3 +5,4 @@ __pycache__/
 .DS_Store
 *.zip
 !Build-files/Slim-E02-bare-PCB.zip
+!Build-files/Slim-E03-bare-PCB.zip

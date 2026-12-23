@@ -1,6 +1,10 @@
 # Safety boundary
 
-P01, P02 and P03 are inert shape studies. Neither E01 nor E02 is not approved for fabrication, powering, charging or listening. [Open issues and bench prerequisites](BUILD.md). Use only the printed gauges, with no energy source. Keep all loose pieces away from children. Do not fit glass in the rigid printed saddles. No real holder, contacts, strain relief, latches, validated thermal material or electrical insulation system is provided.
+E03/P05 is an **unpowered fit study**, not a released lithium product. Keep F1 open. No USB, live cells, real valves in plastic gauges or headphones. F1 does not isolate USB. Do not use unidentified storage cells. Require qualified independent lithium and thermal review and [all E03 gates](electronics/E03/) before powered use.
+
+## Earlier revisions
+
+P01, P02 and P03 are inert shape studies. Neither E01 nor E02 is approved for fabrication, powering, charging or listening. [Open issues and bench prerequisites](BUILD.md). Use only the printed gauges, with no energy source. Keep all loose pieces away from children. Do not fit glass in the rigid printed saddles. No real holder, contacts, strain relief, latches, validated thermal material or electrical insulation system is provided.
 
 E02, like E01, expects a keyed protected pack with a temperature sensor. An unknown stored 18650 is not that pack. Never adapt any bay to charge a loose cell or bypass its mechanical blocker. A future design requires known cell chemistry, ratings and condition, qualified contacts, reverse-insertion protection, short/overcurrent and over/undervoltage protection, positive retention, temperature sensing at the cell, charger and shutdown verification. Qualified independent Li-ion and thermal review is required before battery use.
 
