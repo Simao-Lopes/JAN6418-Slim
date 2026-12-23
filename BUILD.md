@@ -17,7 +17,7 @@
 |Pack|Only a reviewed protected single-cell pack with actual NTC curve and numbered mating drawing. J4 pin 1 BAT+, 2 TS, 3 GND. No loose cells, no hot swapping; P03 bay intentionally obstructed. Verify lead reach, retention, insulation and removal. Independent lithium and thermal review required.|
 |Panel control|Use the [E02-only harness definition](electronics/E02/SOURCING.md). Check continuity unpowered, insulation, switch access and strain relief with samples.|
 |Fit and procurement|Resolve every TBD and verify component heights, tolerance and price to Portugal. Check underside, valve damping and retention, plug and shaft depth on real samples.|
-|PCB process|Confirm stack, drills, corner milling, U7 thermal via and stencil process. E01 plots are incompatible. Fresh E02 CAM and independent layer inspection required after design freeze.|
+|PCB process|Confirm stack, drills, corner milling, U7 thermal via and stencil process. E01 plots are incompatible. [E02 CAM and P03 plates](Build-files/) are available. Confirm drill and slot interpretation, U7 fill/cap and shop DFM before ordering.|
 
 ## Assembly sequence for a future qualified prototype
 

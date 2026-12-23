@@ -1,5 +1,7 @@
 # JAN6418 Slim
 
+**[Build files and fabrication notes](Build-files/)** · [E02 bare-board ZIP](Build-files/Slim-E02-bare-PCB.zip) · [P03 case 3MF](Build-files/Slim-P03-case.3mf) · [Optional fit gauges](Build-files/Slim-P03-gauges.3mf)
+
 **A portable stereo headphone amplifier built around two horizontal JAN 6418 valves.**
 
 **E02 / P03 · engineering preview.** Power cutoff, fault latch, two series relays and a shell with a switch opening. The plastic fit kit is the only build released for trial. **Do not order, energize or connect headphones.**

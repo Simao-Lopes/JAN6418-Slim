@@ -2,4 +2,6 @@
 *.stl binary
 *.png binary
 *.step binary
+*.3mf binary
+Build-files/*.zip binary
 electronics/E01/plot-review-only/* binary
