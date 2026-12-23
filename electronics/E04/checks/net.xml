@@ -1,0 +1,5037 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>Slim-E04.kicad_sch</source>
+    <date>2026-12-23T18:48:37</date>
+    <tool>Eeschema 10.0.8</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>JAN6418 / portable stereo</title>
+        <company/>
+        <rev>E04 HOLD</rev>
+        <date/>
+        <source>Slim-E04.kicad_sch</source>
+        <comment number="1" value="Circuit evaluation only. Not a manufacturing release."/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="BT1">
+      <value>1043</value>
+      <footprint>JAN:BT1043</footprint>
+      <datasheet>https://www.keyelco.com/product.cfm/product_id/919</datasheet>
+      <fields>
+        <field name="Footprint">JAN:BT1043</field>
+        <field name="Datasheet">https://www.keyelco.com/product.cfm/product_id/919</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="Holder" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9f06fdfd-d1dc-4bb5-9b7d-72c98f88591d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C3">
+      <value>4.7u</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="C" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b04bc10a-0675-4b3f-b927-d988fbb7dcad</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C5">
+      <value>100u</value>
+      <footprint>Capacitor_THT:CP_Radial_D6.3mm_P2.50mm</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_THT:CP_Radial_D6.3mm_P2.50mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="CP" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2135806b-722f-4a15-acc6-daff8f142bc4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C6">
+      <value>4.7u</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="C" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>36e0dac0-4bcc-47aa-9aae-4af564c9b2b4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C7">
+      <value>1u</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="C" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a849bf92-efa7-4532-bd66-f0fe5efa1996</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C8">
+      <value>1u</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="C" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e8a610ea-b10c-48f4-b771-1fcec6000184</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C9">
+      <value>220u</value>
+      <footprint>Capacitor_THT:CP_Radial_D8.0mm_P3.50mm</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_THT:CP_Radial_D8.0mm_P3.50mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="CP" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1df96fcf-3d5f-4dc0-b259-99c8fceb70de</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C10">
+      <value>220u</value>
+      <footprint>Capacitor_THT:CP_Radial_D8.0mm_P3.50mm</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_THT:CP_Radial_D8.0mm_P3.50mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="CP" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e848fc65-3c81-4294-81a3-1518a8bfcce1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C11">
+      <value>1500u</value>
+      <footprint>Capacitor_THT:CP_Radial_D12.5mm_P5.00mm</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_THT:CP_Radial_D12.5mm_P5.00mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="CP" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>63646ed4-26eb-49d7-a335-fecc2dfaba43</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C12">
+      <value>1500u</value>
+      <footprint>Capacitor_THT:CP_Radial_D12.5mm_P5.00mm</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_THT:CP_Radial_D12.5mm_P5.00mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="CP" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e100285b-8859-46c3-a5a6-d78aad293b75</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C15">
+      <value>100u</value>
+      <footprint>Capacitor_THT:CP_Radial_D6.3mm_P2.50mm</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_THT:CP_Radial_D6.3mm_P2.50mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="CP" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9443b836-76d9-4eb5-a52b-9d4ab7a9bef2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C20">
+      <value>2.2u</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="C" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1c96b907-55f8-449a-83f5-c733e8d24ccd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C21">
+      <value>10u</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="C" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9eda07dc-eca7-4716-986e-a80b96e31f2b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C22">
+      <value>10u</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="C" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a2f794ca-4337-4243-acb8-d41a2986d681</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C23">
+      <value>10u</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="C" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>678880e2-e131-4a7a-91c7-8cb4a1070452</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C24">
+      <value>10u</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="C" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2b80f2c7-f002-471e-a99f-e9fa97f3fc3e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C25">
+      <value>10u</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="C" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1488b7d3-4d03-4e26-ab6f-da1827e92b4c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C26">
+      <value>1u</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="C" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>dada9863-3f56-4001-95aa-8aeff82ceb05</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C27">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="C" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8cdff259-5f93-47e1-a1e0-537080496675</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C28">
+      <value>1n6</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="C" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bb04ff74-26e5-4071-b57f-63e909ea04ab</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C29">
+      <value>1u</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="C" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ed879b3a-6f62-46d5-9d8a-840aa7fe94a7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C30">
+      <value>4.7u</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="C" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>229a1615-dfdf-4b4e-bf26-32305981c83a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C31">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="C" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ed390b89-1705-40a1-976c-af1a8cf9e1f7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C32">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="C" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2ab55784-8ca7-467d-abbd-e5be07c6670b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C34">
+      <value>22p</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="C" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6d842382-a8b8-4677-b15d-c27ada92d1e9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C35">
+      <value>22p</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="C" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>542d2b0f-ec9a-4cb0-9328-b32aabcfb6fa</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C40">
+      <value>100u</value>
+      <footprint>Capacitor_THT:CP_Radial_D6.3mm_P2.50mm</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_THT:CP_Radial_D6.3mm_P2.50mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="CP" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8af3a4bf-913a-430a-bfc4-212adfddc15c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C41">
+      <value>100u</value>
+      <footprint>Capacitor_THT:CP_Radial_D6.3mm_P2.50mm</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_THT:CP_Radial_D6.3mm_P2.50mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="CP" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7ef3b0da-e1d7-49ed-9ac3-2eb1734033cc</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C42">
+      <value>100u</value>
+      <footprint>Capacitor_THT:CP_Radial_D6.3mm_P2.50mm</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_THT:CP_Radial_D6.3mm_P2.50mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="CP" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7166c6ce-4b63-4b35-a132-658a74a2c062</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C43">
+      <value>100u</value>
+      <footprint>Capacitor_THT:CP_Radial_D6.3mm_P2.50mm</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_THT:CP_Radial_D6.3mm_P2.50mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="CP" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1622cf9e-16e5-40c9-9e16-3d30f9fb6c21</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C50">
+      <value>100p</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="C" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>24e35529-18b5-4075-b7f9-77be72d4afbb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C51">
+      <value>100p</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="C" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>08445682-1b44-410d-97fe-5c53df2e4ed1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C52">
+      <value>100p</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="C" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9d188912-eced-4071-a95c-7c361a0223cd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C53">
+      <value>100p</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="C" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7062b880-c57b-4a44-88e6-48f42df8d0aa</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C60">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="C" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>db85a1e1-6d67-4ec6-8040-587d88771614</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C61">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="C" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a88cb658-f458-4ab0-bdff-40d2124ed68e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C62">
+      <value>1.5u</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="C" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0a1fa4b5-5b98-4c2d-938f-15ac99e70a84</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C63">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="C" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fc02d0ea-adee-42e2-9cb3-9477a859dd32</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C64">
+      <value>220n</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="C" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b0171def-bcba-4f5f-b97a-ef770b056602</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C65">
+      <value>220n</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="C" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>51419c15-0302-46fb-b1f8-10e90e74f797</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C80">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="C" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4eaaa3a3-ed22-4841-9108-0a010c694a80</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C81">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="C" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a02b1cee-7615-47e6-943b-a59b8c37bc64</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C82">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="C" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0df1d0fe-0737-457a-893a-b0bb35a1fae9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C100">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="C" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3bea41c5-5f5f-452b-8fc3-544ef5c985ab</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D1">
+      <value>PMEG2010AEH</value>
+      <footprint>Diode_SMD:D_SOD-323F</footprint>
+      <fields>
+        <field name="Footprint">Diode_SMD:D_SOD-323F</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="Schottky" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>17f475bb-315e-48e7-8354-236e6ed835b4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D2">
+      <value>Charge</value>
+      <footprint>LED_SMD:LED_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">LED_SMD:LED_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="LED" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>04ecdc15-eafa-4461-82c3-91e14f463f5f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D3">
+      <value>1N4148W</value>
+      <footprint>Diode_SMD:D_SOD-123</footprint>
+      <fields>
+        <field name="Footprint">Diode_SMD:D_SOD-123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="Flyback" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7c537256-85c7-4ff2-8cbb-bd53773c0051</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D4">
+      <value>1N4148W</value>
+      <footprint>Diode_SMD:D_SOD-123</footprint>
+      <fields>
+        <field name="Footprint">Diode_SMD:D_SOD-123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="Flyback" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ff571709-ec0b-46da-b698-eaa1e6a6f2d9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="F1">
+      <value>2A HOLD OPEN</value>
+      <footprint>Fuse:Fuse_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Fuse:Fuse_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="Fuse" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>64b6d964-8c78-43f9-bc55-300c394677c6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J1">
+      <value>SJ1-3513N</value>
+      <footprint>Connector_Audio:Jack_3.5mm_CUI_SJ1-3513N_Horizontal</footprint>
+      <fields>
+        <field name="Footprint">Connector_Audio:Jack_3.5mm_CUI_SJ1-3513N_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="Jack" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>624b8b05-367a-4813-abf3-84743024a5da</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="T"/>
+            <pin num="R"/>
+            <pin num="S"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J2">
+      <value>SJ1-3513N</value>
+      <footprint>Connector_Audio:Jack_3.5mm_CUI_SJ1-3513N_Horizontal</footprint>
+      <fields>
+        <field name="Footprint">Connector_Audio:Jack_3.5mm_CUI_SJ1-3513N_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="Jack" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>477d19c9-dee5-46b7-8ebf-eb98abd570d6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="T"/>
+            <pin num="R"/>
+            <pin num="S"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J3">
+      <value>USB4105</value>
+      <footprint>Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal</footprint>
+      <fields>
+        <field name="Footprint">Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="USB_C" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6d6c7858-bad9-4cfd-b251-e6742a466ed9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="A1"/>
+            <pin num="A4"/>
+            <pin num="A5"/>
+            <pin num="A6"/>
+            <pin num="A7"/>
+            <pin num="A8"/>
+            <pin num="A9"/>
+            <pin num="A12"/>
+            <pin num="B1"/>
+            <pin num="B4"/>
+            <pin num="B5"/>
+            <pin num="B6"/>
+            <pin num="B7"/>
+            <pin num="B8"/>
+            <pin num="B9"/>
+            <pin num="B12"/>
+            <pin num="SH"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="K1">
+      <value>G6K-2P-Y DC12</value>
+      <footprint>Relay_THT:Relay_DPDT_Omron_G6K-2P-Y</footprint>
+      <datasheet>https://omronfs.omron.com/en_US/ecb/products/pdf/en-g6k.pdf</datasheet>
+      <fields>
+        <field name="Footprint">Relay_THT:Relay_DPDT_Omron_G6K-2P-Y</field>
+        <field name="Datasheet">https://omronfs.omron.com/en_US/ecb/products/pdf/en-g6k.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="Relay" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c9cf7ceb-7832-4aa2-a080-1102fb2eec8d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="A1"/>
+            <pin num="12"/>
+            <pin num="11"/>
+            <pin num="14"/>
+            <pin num="24"/>
+            <pin num="21"/>
+            <pin num="22"/>
+            <pin num="A2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="K2">
+      <value>G6K-2P-Y DC12</value>
+      <footprint>Relay_THT:Relay_DPDT_Omron_G6K-2P-Y</footprint>
+      <datasheet>https://omronfs.omron.com/en_US/ecb/products/pdf/en-g6k.pdf</datasheet>
+      <fields>
+        <field name="Footprint">Relay_THT:Relay_DPDT_Omron_G6K-2P-Y</field>
+        <field name="Datasheet">https://omronfs.omron.com/en_US/ecb/products/pdf/en-g6k.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="Relay" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ea3072e7-56d4-4d73-8d25-3712c2ad7f0f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="A1"/>
+            <pin num="12"/>
+            <pin num="11"/>
+            <pin num="14"/>
+            <pin num="24"/>
+            <pin num="21"/>
+            <pin num="22"/>
+            <pin num="A2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="L1">
+      <value>3.3uH</value>
+      <footprint>Inductor_SMD:L_Bourns_SRN6045TA</footprint>
+      <fields>
+        <field name="Footprint">Inductor_SMD:L_Bourns_SRN6045TA</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="L" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>accae693-20cf-4a2b-8192-1a81d8c2b843</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q1">
+      <value>AO3400A</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="FET" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d4456907-b187-4e9e-a441-96a3113bdd89</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q2">
+      <value>AO3401A</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="FET" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e5e74fe4-50ab-4f2a-a276-89c0cb1ed864</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q3">
+      <value>AO3400A</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="FET" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3e2a8d82-37cf-4d68-8a5f-9f0548bbefd3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q4">
+      <value>AO3400A</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="FET" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5ecbb358-ea4d-404a-a5d4-c6a6dead2dcf</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q5">
+      <value>AO3400A</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="FET" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>18857fc6-3904-462f-a436-00fb98e31a44</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q6">
+      <value>AO3400A</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="FET" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>04528f80-e923-4fa6-8c48-f19e05309624</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q7">
+      <value>AO3400A</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="FET" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b9a2095c-ab15-4bdd-b3dd-c1a35c4fe06b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q8">
+      <value>AO3400A</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="FET" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bcdffe43-6623-4763-bc4c-704b8611a710</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q9">
+      <value>AO3401A</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="FET" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>223b09a8-3227-4641-a174-f6f532cf76ac</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q10">
+      <value>AO3401A</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="FET" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c856da4c-2031-4293-ab16-ac13298be0b9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R2">
+      <value>68k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d1c43501-b6fc-4f42-bfe7-070e819dc300</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R3">
+      <value>68k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c205c9d9-74a0-40db-aad2-578189a52d9e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R4">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fb2ae52a-e335-4443-a6f0-72824826d0e0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R5">
+      <value>330k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>be9c4456-4238-4e4d-8642-729d3d672c2c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R6">
+      <value>330k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9219e82f-ae7a-46fc-9146-98ef50286776</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R7">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a21dbccf-6b88-4cd0-af9a-9a2858d0d516</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R8">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>17de0fef-0c25-4f20-8970-9024140251b1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R11">
+      <value>4R7</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9c53130a-154c-48bc-ab01-a9f947e16fcb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R12">
+      <value>158k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>608cf673-999f-411d-95d3-203861a7a7eb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R13">
+      <value>18k2</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>dbed5f77-f224-4b7d-8757-b5607ccfa298</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R14">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>42031c19-839e-4b84-9ed2-ff91be25fa73</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R15">
+      <value>2R2</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f585beaa-a3e1-4191-8c71-eff44c286619</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R16">
+      <value>2R2</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c5db4932-d8b4-46bb-a537-102e65eb20d9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R17">
+      <value>2R2</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>505ddb9a-6c26-468c-a49d-58496b230c63</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R18">
+      <value>2R2</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>91dfbd55-3388-4539-b5d1-cf8159a0d030</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R20">
+      <value>5k1</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1511a716-9b70-4ea4-a5d2-786a441f1c82</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R21">
+      <value>5k1</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>07e6964f-5963-461c-9d1a-ced141cd79ac</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R22">
+      <value>2k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0367ff6b-de03-4d51-af09-7789c0008bb8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R23">
+      <value>2k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d63b45c3-3012-4b8f-b025-45f3d4fea78d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R24">
+      <value>68k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4cf69e06-b980-41d9-9ffb-b31cbf7e58f4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R25">
+      <value>2k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8828fd0d-d3f0-4011-ab74-fc5510594c31</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R26">
+      <value>47k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>db3c1f2a-bd40-4679-bfea-612f3af2e8ea</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R30">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d9017cd4-312b-45c8-a0e6-415c3202ca6f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R31">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ed5bfef7-20ea-40bd-840c-c27ab1348160</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R32">
+      <value>56</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2fb368f5-d2cf-4d11-bf30-ae85a6ac5fad</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R33">
+      <value>56</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>eba5b32c-6623-4ee4-a257-1d94b73f868d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R34">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>938d064d-417e-4020-93ba-2af6c03edab2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R35">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bda7e261-ba68-427e-9504-637003dfce94</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R36">
+      <value>68k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>753a0628-5654-4dcb-b79e-67f156a8c605</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R37">
+      <value>68k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b1eedc35-6da2-474e-80b5-c1cdb5975fa6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R38">
+      <value>220</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0720c528-ae80-42bb-a86d-ab3e6bbcf6f0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R39">
+      <value>220</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b84e5397-6e06-4c3f-b993-df1156357118</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R40">
+      <value>2k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c39c9973-1376-419e-b537-8d8b9663a24d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R41">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7907af8e-8032-43c7-9f86-2c0a69d64e0a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R42">
+      <value>2k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d143b5d2-f88a-476b-a845-8a5d248a2dcb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R43">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0b03ef25-ee8a-43cb-8b91-a10eb5a661e8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R44">
+      <value>2k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>32a2322e-16a1-4166-960e-5b89e8a3e826</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R45">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9f9f3e7d-020a-448e-bcf7-01306a66f678</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R46">
+      <value>2k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>793d577d-9f54-4d11-9461-4ae1d24554fe</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R47">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f92d120d-0a96-4477-b033-454a48b819a0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R60">
+      <value>68k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9d66de7e-61d8-4251-8673-6eb103b6167a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R61">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>eb282e46-b39c-447e-92fe-8194e851c754</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R62">
+      <value>47k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2779f0f4-1286-470a-81df-ffeb48597b49</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R63">
+      <value>261k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1eeb2e15-4baf-4c49-aec6-9d416adc9758</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R64">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0728bd42-fdca-432a-a8cb-b9784b1e1486</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R65">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>af74bbee-65ab-48c7-a55a-c6837aa36521</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R66">
+      <value>100k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a1df6e44-228f-4638-bbcd-8eb564c7ca17</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R67">
+      <value>680</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2d5809dc-c516-4a62-b991-5f9f4de7f58d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R70">
+      <value>100k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0b23a7a3-554d-409b-8d66-36ee1d7bdac7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R71">
+      <value>12k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e39917ff-fc0f-4eca-8595-3fc6cad4b918</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R72">
+      <value>100k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2768062b-7ed5-4293-8daf-8281c937f0eb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R73">
+      <value>1M</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ab296588-856f-4450-96f8-eef8eca1144e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R74">
+      <value>1M</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5baa4c29-18f7-4649-af93-a0d04ae3b972</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R75">
+      <value>1M</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7e25c6b0-df63-42de-bdc1-0dbd6f68bbdf</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R76">
+      <value>1M</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>72faa044-dedd-4e96-acd0-f468591a8570</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R80">
+      <value>78k7</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>571d5c79-3e28-46f8-862e-468748dc63ca</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R81">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5e297e16-a121-41cc-86e6-287e7787982d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R82">
+      <value>680k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c61482c8-24a1-49e4-9a34-289ae9ef97c7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R83">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ff584ed9-2756-446c-b9e8-23092132931d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R84">
+      <value>47k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>aecf443d-01f6-42ea-b70e-0b1b895081a1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R85">
+      <value>100k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a1243654-f901-49df-be09-73b670977091</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R86">
+      <value>1M</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>62bcc7ee-40a0-4c84-8ac0-6961b092d5f6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R87">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>84813447-381f-4af3-98a2-3fd52d7f1f72</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R88">
+      <value>680</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>97e0bad1-00ed-46e3-9bf8-ccec1ef0ad59</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R89">
+      <value>100</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cbe500d3-abba-4cd3-9bcf-d976f0a62460</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R90">
+      <value>100k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bd1750b3-66bb-488c-ba9a-bc776201efa7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R91">
+      <value>56k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e6bbba5e-9cbe-4d9d-a2ce-ac6467c8aec0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R92">
+      <value>100k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>04f95e8b-59f6-417f-ab82-068f31ded8b9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R93">
+      <value>100k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d481f815-685c-440f-962e-26bf50f88896</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R94">
+      <value>150k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e4399fc4-5a2b-4a91-ab73-ce6e5cfc50d3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R95">
+      <value>300k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9bbeb82c-cbb8-43d1-8b6b-27762461aa2e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R96">
+      <value>100k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ff10a718-d8ea-4e4f-b78a-9f72aad36f45</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R97">
+      <value>150k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3f3f1aae-3ccf-42ae-b6bb-ed28afc0e973</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R98">
+      <value>300k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>783893f4-4169-4df4-9b85-3d959955cd9e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R100">
+      <value>330</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a6b382a7-34cf-4454-9f20-440e41732fdd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R101">
+      <value>2k2</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a256565f-6d37-44a9-9ae8-586715cc4212</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R102">
+      <value>470k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>93e5c513-1acf-421b-a88e-733331feeba4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RV1">
+      <value>10k dual log</value>
+      <footprint>JAN:RK097_panel</footprint>
+      <fields>
+        <field name="Footprint">JAN:RK097_panel</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="Volume" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d7659428-a005-48f2-8a86-6576938f894c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW1">
+      <value>Power</value>
+      <footprint>Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="PowerSwitch" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a6f51254-c915-4e09-b3c2-a7600a9b854d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TH1">
+      <value>103AT-2</value>
+      <footprint>JAN:TH103AT</footprint>
+      <fields>
+        <field name="Footprint">JAN:TH103AT</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="NTC" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f1a6dcb0-d007-4f77-8f46-3153b585a825</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP1">
+      <value>LF</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.0mm</footprint>
+      <fields>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="Test" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f63fb536-aa21-418a-94e0-0b5fda7630d4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP2">
+      <value>LPL</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.0mm</footprint>
+      <fields>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="Test" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2b77409e-034d-4f1a-ab81-30a9f0355e7c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP3">
+      <value>LAC</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.0mm</footprint>
+      <fields>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="Test" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>13fee897-3e95-4e4b-862b-7fc1c83f58c9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP4">
+      <value>RF</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.0mm</footprint>
+      <fields>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="Test" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>26bc883b-3781-471d-9723-783b3320435a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP5">
+      <value>RPL</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.0mm</footprint>
+      <fields>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="Test" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6def761f-677f-49b8-8230-7bb3ad245ce7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP6">
+      <value>RAC</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.0mm</footprint>
+      <fields>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="Test" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b4d77adf-b477-4a95-8001-7aabc7751175</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP7">
+      <value>GND</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.0mm</footprint>
+      <fields>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="Test" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3734255b-d76d-445c-a8dd-a86ca387dbbf</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP8">
+      <value>HEAT</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.0mm</footprint>
+      <fields>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="Test" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>592f5dd0-4ee9-4997-b28a-778c205bbfb8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP9">
+      <value>RAW</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.0mm</footprint>
+      <fields>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="Test" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a25d5a1d-d468-467e-bf29-235189e4e582</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP10">
+      <value>AV</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.0mm</footprint>
+      <fields>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="Test" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1194f62b-a698-4b64-be34-00b3207972f8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP11">
+      <value>MID</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.0mm</footprint>
+      <fields>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="Test" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>471f750e-912b-41a1-8bbc-1655e36946a8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U1">
+      <value>JAN6418</value>
+      <footprint>JAN:V3_6418</footprint>
+      <datasheet>https://frank.pocnet.net/sheets/084/c/CK6418.pdf</datasheet>
+      <fields>
+        <field name="Footprint">JAN:V3_6418</field>
+        <field name="Datasheet">https://frank.pocnet.net/sheets/084/c/CK6418.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="JAN6418" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9ea8619e-fb6a-4997-a37d-d3f73ceebb21</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U2">
+      <value>JAN6418</value>
+      <footprint>JAN:V3_6418</footprint>
+      <datasheet>https://frank.pocnet.net/sheets/084/c/CK6418.pdf</datasheet>
+      <fields>
+        <field name="Footprint">JAN:V3_6418</field>
+        <field name="Datasheet">https://frank.pocnet.net/sheets/084/c/CK6418.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="JAN6418" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>93c3f660-3aa2-46e5-82fc-56879d728563</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U3">
+      <value>OPA1688IDR</value>
+      <footprint>Package_SO:SOIC-8_3.9x4.9mm_P1.27mm</footprint>
+      <datasheet>https://www.ti.com/lit/ds/symlink/opa1688.pdf</datasheet>
+      <fields>
+        <field name="Footprint">Package_SO:SOIC-8_3.9x4.9mm_P1.27mm</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/opa1688.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="OPA1688" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d8263ffb-020d-437f-baec-1b9b063f81cb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U4">
+      <value>TPS61085PWR</value>
+      <footprint>Package_SO:TSSOP-8_4.4x3mm_P0.65mm</footprint>
+      <datasheet>https://www.ti.com/lit/ds/symlink/tps81085.pdf</datasheet>
+      <fields>
+        <field name="Footprint">Package_SO:TSSOP-8_4.4x3mm_P0.65mm</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tps81085.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="TPS61085" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6267c624-4ec8-422c-955c-c3105f7cb748</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U5">
+      <value>OPA1688IDR</value>
+      <footprint>Package_SO:SOIC-8_3.9x4.9mm_P1.27mm</footprint>
+      <datasheet>https://www.ti.com/lit/ds/symlink/opa1688.pdf</datasheet>
+      <fields>
+        <field name="Footprint">Package_SO:SOIC-8_3.9x4.9mm_P1.27mm</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/opa1688.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="OPA1688" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>77d9b9a8-921d-463a-82cf-b61ad98b81d7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U6">
+      <value>TLV75518PDBVR</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-5</footprint>
+      <datasheet>https://www.ti.com/lit/ds/symlink/tlv755p.pdf</datasheet>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-5</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tlv755p.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="LDO" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>193a6578-f863-4cf3-9e62-950089c049b1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U7">
+      <value>BQ24074RGTR</value>
+      <footprint>Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm_ThermalVias</footprint>
+      <datasheet>https://www.ti.com/lit/ds/symlink/bq24074.pdf</datasheet>
+      <fields>
+        <field name="Footprint">Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm_ThermalVias</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/bq24074.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="BQ24074" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>88d74f94-e904-47d1-af78-f4fe60984ed0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="15"/>
+            <pin num="16"/>
+            <pin num="17"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U8">
+      <value>TPS3808EG01DBVR</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-6</footprint>
+      <datasheet>https://www.ti.com/lit/ds/symlink/tps3808e.pdf</datasheet>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-6</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tps3808e.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="Watch" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9a44c903-4951-45cc-9fc2-a4c1c32bf8e8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U9">
+      <value>TPS3808EG01DBVR</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-6</footprint>
+      <datasheet>https://www.ti.com/lit/ds/symlink/tps3808e.pdf</datasheet>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-6</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tps3808e.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="Watch" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>966784de-436c-47fa-a7a7-d2d490b40efc</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U10">
+      <value>TLV1704AIPWR</value>
+      <footprint>Package_SO:TSSOP-14_4.4x5mm_P0.65mm</footprint>
+      <datasheet>https://www.ti.com/lit/ds/symlink/tlv1704.pdf</datasheet>
+      <fields>
+        <field name="Footprint">Package_SO:TSSOP-14_4.4x5mm_P0.65mm</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tlv1704.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="Window" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>96b3438f-aedd-458b-b7ea-dab5d3c04fe0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U11">
+      <value>TPS3808EG01DBVR</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-6</footprint>
+      <datasheet>https://www.ti.com/lit/ds/symlink/tps3808e.pdf</datasheet>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-6</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tps3808e.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="Watch" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>06d82b12-603a-4b7b-bcf1-098cd103dbcd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U12">
+      <value>SN74HCS74PWR</value>
+      <footprint>Package_SO:TSSOP-14_4.4x5mm_P0.65mm</footprint>
+      <datasheet>https://www.ti.com/lit/ds/symlink/sn74hcs84.pdf</datasheet>
+      <fields>
+        <field name="Footprint">Package_SO:TSSOP-14_4.4x5mm_P0.65mm</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/sn74hcs84.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="DualFF" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3b910981-4205-4ce3-9988-1444465f15e4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U13">
+      <value>TLV1704AIPWR</value>
+      <footprint>Package_SO:TSSOP-14_4.4x5mm_P0.65mm</footprint>
+      <datasheet>https://www.ti.com/lit/ds/symlink/tlv1704.pdf</datasheet>
+      <fields>
+        <field name="Footprint">Package_SO:TSSOP-14_4.4x5mm_P0.65mm</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tlv1704.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="Window" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4ac82cf8-8178-48a4-9ddf-0a39ac6fbdb8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U14">
+      <value>BQ29728DSET</value>
+      <footprint>JAN:DSE6</footprint>
+      <datasheet>https://www.ti.com/lit/ds/symlink/bq2970.pdf</datasheet>
+      <fields>
+        <field name="Footprint">JAN:DSE6</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/bq2970.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="Protector" description=""/>
+      <property name="Sheetname" value="Slim-E04"/>
+      <property name="Sheetfile" value="Slim-E04.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>81d4b14d-5b28-48ba-acb0-47f43e654e14</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="JAN" part="BQ24074">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">BQ24074</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="TS" type="input"/>
+        <pin num="2" name="BAT" type="bidirectional"/>
+        <pin num="3" name="BAT" type="bidirectional"/>
+        <pin num="4" name="~CE" type="input"/>
+        <pin num="5" name="EN2" type="input"/>
+        <pin num="6" name="EN1" type="input"/>
+        <pin num="7" name="~PG" type="open_collector"/>
+        <pin num="8" name="VSS" type="power_in"/>
+        <pin num="9" name="~CHG" type="open_collector"/>
+        <pin num="10" name="OUT" type="power_out"/>
+        <pin num="11" name="OUT" type="passive"/>
+        <pin num="12" name="ILIM" type="passive"/>
+        <pin num="13" name="IN" type="power_in"/>
+        <pin num="14" name="TMR" type="passive"/>
+        <pin num="15" name="ITERM" type="passive"/>
+        <pin num="16" name="ISET" type="passive"/>
+        <pin num="17" name="EP" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="JAN" part="C">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JAN" part="CP">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">CP</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JAN" part="DualFF">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">DualFF</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="~CLR1" type="input"/>
+        <pin num="2" name="D1" type="input"/>
+        <pin num="3" name="CLK1" type="input"/>
+        <pin num="4" name="~PRE1" type="input"/>
+        <pin num="5" name="Q1" type="output"/>
+        <pin num="6" name="~Q1" type="output"/>
+        <pin num="7" name="GND" type="power_in"/>
+        <pin num="8" name="~Q2" type="output"/>
+        <pin num="9" name="Q2" type="output"/>
+        <pin num="10" name="~PRE2" type="input"/>
+        <pin num="11" name="CLK2" type="input"/>
+        <pin num="12" name="D2" type="input"/>
+        <pin num="13" name="~CLR2" type="input"/>
+        <pin num="14" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="JAN" part="FET">
+      <fields>
+        <field name="Reference">Q</field>
+        <field name="Value">FET</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="G" type="passive"/>
+        <pin num="2" name="S" type="passive"/>
+        <pin num="3" name="D" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JAN" part="Flyback">
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">Flyback</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JAN" part="Fuse">
+      <fields>
+        <field name="Reference">F</field>
+        <field name="Value">Fuse</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="IN" type="passive"/>
+        <pin num="2" name="OUT" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JAN" part="Holder">
+      <fields>
+        <field name="Reference">BT</field>
+        <field name="Value">Holder</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="POS" type="passive"/>
+        <pin num="2" name="NEG" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JAN" part="JAN6418">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">JAN6418</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="P" type="passive"/>
+        <pin num="2" name="G2" type="passive"/>
+        <pin num="3" name="F-" type="passive"/>
+        <pin num="4" name="G1" type="passive"/>
+        <pin num="5" name="F+" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JAN" part="Jack">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Jack</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="R" name="RING" type="passive"/>
+        <pin num="S" name="SLEEVE" type="passive"/>
+        <pin num="T" name="TIP" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JAN" part="L">
+      <fields>
+        <field name="Reference">L</field>
+        <field name="Value">L</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JAN" part="LDO">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">LDO</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="IN" type="power_in"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="EN" type="input"/>
+        <pin num="4" name="NC" type="passive"/>
+        <pin num="5" name="OUT" type="power_out"/>
+      </pins>
+    </libpart>
+    <libpart lib="JAN" part="LED">
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">LED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JAN" part="NTC">
+      <fields>
+        <field name="Reference">TH</field>
+        <field name="Value">NTC</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="NTC" type="passive"/>
+        <pin num="2" name="RET" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JAN" part="OPA1688">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">OPA1688</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="OUTA" type="output"/>
+        <pin num="2" name="-A" type="input"/>
+        <pin num="3" name="+A" type="input"/>
+        <pin num="4" name="V-" type="power_in"/>
+        <pin num="5" name="+B" type="input"/>
+        <pin num="6" name="-B" type="input"/>
+        <pin num="7" name="OUTB" type="output"/>
+        <pin num="8" name="V+" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="JAN" part="PowerSwitch">
+      <fields>
+        <field name="Reference">SW</field>
+        <field name="Value">PowerSwitch</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="IN" type="passive"/>
+        <pin num="2" name="OUT" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JAN" part="Protector">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">Protector</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="NC" type="passive"/>
+        <pin num="2" name="COUT" type="passive"/>
+        <pin num="3" name="DOUT" type="passive"/>
+        <pin num="4" name="VSS" type="passive"/>
+        <pin num="5" name="BAT" type="passive"/>
+        <pin num="6" name="VM" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JAN" part="R">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JAN" part="Relay">
+      <fields>
+        <field name="Reference">K</field>
+        <field name="Value">Relay</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="11" name="COM1" type="passive"/>
+        <pin num="12" name="NC1" type="passive"/>
+        <pin num="14" name="NO1" type="passive"/>
+        <pin num="21" name="COM2" type="passive"/>
+        <pin num="22" name="NC2" type="passive"/>
+        <pin num="24" name="NO2" type="passive"/>
+        <pin num="A1" name="+" type="passive"/>
+        <pin num="A2" name="-" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JAN" part="Schottky">
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">Schottky</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JAN" part="TPS61085">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">TPS61085</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="COMP" type="bidirectional"/>
+        <pin num="2" name="FB" type="input"/>
+        <pin num="3" name="EN" type="input"/>
+        <pin num="4" name="GND" type="power_in"/>
+        <pin num="5" name="SW" type="output"/>
+        <pin num="6" name="IN" type="power_in"/>
+        <pin num="7" name="FREQ" type="input"/>
+        <pin num="8" name="SS" type="input"/>
+      </pins>
+    </libpart>
+    <libpart lib="JAN" part="Test">
+      <fields>
+        <field name="Reference">TP</field>
+        <field name="Value">Test</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="PAD" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JAN" part="USB_C">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">USB_C</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="A1" name="G" type="power_out"/>
+        <pin num="A4" name="V" type="power_out"/>
+        <pin num="A5" name="CC1" type="passive"/>
+        <pin num="A6" name="DP" type="passive"/>
+        <pin num="A7" name="DM" type="passive"/>
+        <pin num="A8" name="SBU" type="passive"/>
+        <pin num="A9" name="V" type="passive"/>
+        <pin num="A12" name="G" type="passive"/>
+        <pin num="B1" name="G" type="passive"/>
+        <pin num="B4" name="V" type="passive"/>
+        <pin num="B5" name="CC2" type="passive"/>
+        <pin num="B6" name="DP" type="passive"/>
+        <pin num="B7" name="DM" type="passive"/>
+        <pin num="B8" name="SBU" type="passive"/>
+        <pin num="B9" name="V" type="passive"/>
+        <pin num="B12" name="G" type="passive"/>
+        <pin num="SH" name="SH" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JAN" part="Volume">
+      <fields>
+        <field name="Reference">RV</field>
+        <field name="Value">Volume</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="HI-L" type="passive"/>
+        <pin num="2" name="W-L" type="passive"/>
+        <pin num="3" name="LO-L" type="passive"/>
+        <pin num="4" name="HI-R" type="passive"/>
+        <pin num="5" name="W-R" type="passive"/>
+        <pin num="6" name="LO-R" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JAN" part="Watch">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">Watch</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="~RST" type="open_collector"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="~MR" type="input"/>
+        <pin num="4" name="CT" type="passive"/>
+        <pin num="5" name="SNS" type="input"/>
+        <pin num="6" name="VDD" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="JAN" part="Window">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">Window</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="O2" type="open_collector"/>
+        <pin num="2" name="O1" type="open_collector"/>
+        <pin num="3" name="V+" type="power_in"/>
+        <pin num="4" name="A-" type="input"/>
+        <pin num="5" name="A+" type="input"/>
+        <pin num="6" name="B-" type="input"/>
+        <pin num="7" name="B+" type="input"/>
+        <pin num="8" name="C-" type="input"/>
+        <pin num="9" name="C+" type="input"/>
+        <pin num="10" name="D-" type="input"/>
+        <pin num="11" name="D+" type="input"/>
+        <pin num="12" name="V-" type="power_in"/>
+        <pin num="13" name="O4" type="open_collector"/>
+        <pin num="14" name="O3" type="open_collector"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="JAN">
+      <uri>${KIPRJMOD}/JAN.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/ARMED" class="Default">
+      <node ref="U12" pin="12" pinfunction="D2_12" pintype="input"/>
+      <node ref="U12" pin="5" pinfunction="Q1_5" pintype="output"/>
+    </net>
+    <net code="2" name="/AV" class="Default">
+      <node ref="C10" pin="1" pintype="passive"/>
+      <node ref="C31" pin="1" pintype="passive"/>
+      <node ref="C32" pin="1" pintype="passive"/>
+      <node ref="R11" pin="2" pintype="passive"/>
+      <node ref="R7" pin="1" pintype="passive"/>
+      <node ref="TP10" pin="1" pinfunction="PAD_1" pintype="passive"/>
+      <node ref="U3" pin="8" pinfunction="V+_8" pintype="power_in"/>
+      <node ref="U5" pin="8" pinfunction="V+_8" pintype="power_in"/>
+    </net>
+    <net code="3" name="/BAT" class="Default">
+      <node ref="C21" pin="1" pintype="passive"/>
+      <node ref="Q10" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="Q9" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="R100" pin="1" pintype="passive"/>
+      <node ref="U7" pin="2" pinfunction="BAT_2" pintype="bidirectional"/>
+      <node ref="U7" pin="3" pinfunction="BAT_3" pintype="bidirectional"/>
+    </net>
+    <net code="4" name="/BOT" class="Default">
+      <node ref="R91" pin="2" pintype="passive"/>
+      <node ref="R92" pin="1" pintype="passive"/>
+      <node ref="U13" pin="10" pinfunction="D-_10" pintype="input"/>
+      <node ref="U13" pin="6" pinfunction="B-_6" pintype="input"/>
+    </net>
+    <net code="5" name="/BS" class="Default">
+      <node ref="C100" pin="1" pintype="passive"/>
+      <node ref="R100" pin="2" pintype="passive"/>
+      <node ref="U14" pin="5" pinfunction="BAT_5" pintype="passive"/>
+    </net>
+    <net code="6" name="/CC1" class="Default">
+      <node ref="J3" pin="A5" pinfunction="CC1_A5" pintype="passive"/>
+      <node ref="R20" pin="1" pintype="passive"/>
+    </net>
+    <net code="7" name="/CC2" class="Default">
+      <node ref="J3" pin="B5" pinfunction="CC2_B5" pintype="passive"/>
+      <node ref="R21" pin="1" pintype="passive"/>
+    </net>
+    <net code="8" name="/CELL" class="Default">
+      <node ref="BT1" pin="1" pinfunction="POS_1" pintype="passive"/>
+      <node ref="F1" pin="1" pinfunction="IN_1" pintype="passive"/>
+    </net>
+    <net code="9" name="/CG" class="Default">
+      <node ref="Q8" pin="1" pinfunction="G_1" pintype="passive"/>
+      <node ref="U14" pin="2" pinfunction="COUT_2" pintype="passive"/>
+    </net>
+    <net code="10" name="/CHECK" class="Default">
+      <node ref="R80" pin="2" pintype="passive"/>
+      <node ref="R81" pin="1" pintype="passive"/>
+      <node ref="R82" pin="2" pintype="passive"/>
+      <node ref="U11" pin="5" pinfunction="SNS_5" pintype="input"/>
+    </net>
+    <net code="11" name="/CHG" class="Default">
+      <node ref="D2" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="U7" pin="9" pinfunction="~CHG_9" pintype="open_collector"/>
+    </net>
+    <net code="12" name="/CLAMP" class="Default">
+      <node ref="D3" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R67" pin="1" pintype="passive"/>
+    </net>
+    <net code="13" name="/CLAMP2" class="Default">
+      <node ref="D4" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R88" pin="1" pintype="passive"/>
+    </net>
+    <net code="14" name="/COIL" class="Default">
+      <node ref="D3" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="K1" pin="A2" pinfunction="-_A2" pintype="passive"/>
+      <node ref="Q1" pin="3" pinfunction="D_3" pintype="passive"/>
+    </net>
+    <net code="15" name="/COIL2" class="Default">
+      <node ref="D4" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="K2" pin="A2" pinfunction="-_A2" pintype="passive"/>
+      <node ref="Q6" pin="3" pinfunction="D_3" pintype="passive"/>
+    </net>
+    <net code="16" name="/COMP" class="Default">
+      <node ref="R26" pin="1" pintype="passive"/>
+      <node ref="U4" pin="1" pinfunction="COMP_1" pintype="bidirectional"/>
+    </net>
+    <net code="17" name="/COMPR" class="Default">
+      <node ref="C28" pin="1" pintype="passive"/>
+      <node ref="R26" pin="2" pintype="passive"/>
+    </net>
+    <net code="18" name="/CONTROL" class="Default">
+      <node ref="R89" pin="1" pintype="passive"/>
+      <node ref="SW1" pin="2" pinfunction="OUT_2" pintype="passive"/>
+    </net>
+    <net code="19" name="/DD" class="Default">
+      <node ref="Q7" pin="3" pinfunction="D_3" pintype="passive"/>
+      <node ref="Q8" pin="3" pinfunction="D_3" pintype="passive"/>
+    </net>
+    <net code="20" name="/DELAY" class="Default">
+      <node ref="C62" pin="1" pintype="passive"/>
+      <node ref="U9" pin="4" pinfunction="CT_4" pintype="passive"/>
+    </net>
+    <net code="21" name="/DG" class="Default">
+      <node ref="Q7" pin="1" pinfunction="G_1" pintype="passive"/>
+      <node ref="U14" pin="3" pinfunction="DOUT_3" pintype="passive"/>
+    </net>
+    <net code="22" name="/FALL" class="Default">
+      <node ref="Q5" pin="3" pinfunction="D_3" pintype="passive"/>
+      <node ref="R87" pin="2" pintype="passive"/>
+      <node ref="U12" pin="11" pinfunction="CLK2_11" pintype="input"/>
+    </net>
+    <net code="23" name="/FB" class="Default">
+      <node ref="R12" pin="2" pintype="passive"/>
+      <node ref="R13" pin="1" pintype="passive"/>
+      <node ref="U4" pin="2" pinfunction="FB_2" pintype="input"/>
+    </net>
+    <net code="24" name="/GATE" class="Default">
+      <node ref="Q1" pin="1" pinfunction="G_1" pintype="passive"/>
+      <node ref="Q5" pin="1" pinfunction="G_1" pintype="passive"/>
+      <node ref="Q6" pin="1" pinfunction="G_1" pintype="passive"/>
+      <node ref="R65" pin="2" pintype="passive"/>
+      <node ref="R66" pin="1" pintype="passive"/>
+      <node ref="U12" pin="3" pinfunction="CLK1_3" pintype="input"/>
+      <node ref="U9" pin="1" pinfunction="~RST_1" pintype="open_collector"/>
+    </net>
+    <net code="25" name="/GND" class="Default">
+      <node ref="C10" pin="2" pintype="passive"/>
+      <node ref="C15" pin="2" pintype="passive"/>
+      <node ref="C20" pin="2" pintype="passive"/>
+      <node ref="C21" pin="2" pintype="passive"/>
+      <node ref="C22" pin="2" pintype="passive"/>
+      <node ref="C23" pin="2" pintype="passive"/>
+      <node ref="C24" pin="2" pintype="passive"/>
+      <node ref="C25" pin="2" pintype="passive"/>
+      <node ref="C26" pin="2" pintype="passive"/>
+      <node ref="C27" pin="2" pintype="passive"/>
+      <node ref="C28" pin="2" pintype="passive"/>
+      <node ref="C29" pin="2" pintype="passive"/>
+      <node ref="C30" pin="2" pintype="passive"/>
+      <node ref="C31" pin="2" pintype="passive"/>
+      <node ref="C32" pin="2" pintype="passive"/>
+      <node ref="C34" pin="2" pintype="passive"/>
+      <node ref="C35" pin="2" pintype="passive"/>
+      <node ref="C40" pin="2" pintype="passive"/>
+      <node ref="C41" pin="2" pintype="passive"/>
+      <node ref="C42" pin="2" pintype="passive"/>
+      <node ref="C43" pin="2" pintype="passive"/>
+      <node ref="C5" pin="2" pintype="passive"/>
+      <node ref="C60" pin="2" pintype="passive"/>
+      <node ref="C61" pin="2" pintype="passive"/>
+      <node ref="C62" pin="2" pintype="passive"/>
+      <node ref="C63" pin="2" pintype="passive"/>
+      <node ref="C64" pin="2" pintype="passive"/>
+      <node ref="C65" pin="2" pintype="passive"/>
+      <node ref="C80" pin="2" pintype="passive"/>
+      <node ref="C81" pin="2" pintype="passive"/>
+      <node ref="C82" pin="2" pintype="passive"/>
+      <node ref="C9" pin="2" pintype="passive"/>
+      <node ref="J1" pin="S" pinfunction="SLEEVE_S" pintype="passive"/>
+      <node ref="J2" pin="S" pinfunction="SLEEVE_S" pintype="passive"/>
+      <node ref="J3" pin="A1" pinfunction="G_A1" pintype="power_out"/>
+      <node ref="J3" pin="A12" pinfunction="G_A12" pintype="passive"/>
+      <node ref="J3" pin="B1" pinfunction="G_B1" pintype="passive"/>
+      <node ref="J3" pin="B12" pinfunction="G_B12" pintype="passive"/>
+      <node ref="J3" pin="SH" pinfunction="SH_SH" pintype="passive"/>
+      <node ref="Q1" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="Q3" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="Q4" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="Q5" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="Q6" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="Q8" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="R101" pin="1" pintype="passive"/>
+      <node ref="R13" pin="2" pintype="passive"/>
+      <node ref="R20" pin="2" pintype="passive"/>
+      <node ref="R21" pin="2" pintype="passive"/>
+      <node ref="R22" pin="2" pintype="passive"/>
+      <node ref="R23" pin="2" pintype="passive"/>
+      <node ref="R24" pin="2" pintype="passive"/>
+      <node ref="R32" pin="2" pintype="passive"/>
+      <node ref="R33" pin="2" pintype="passive"/>
+      <node ref="R34" pin="2" pintype="passive"/>
+      <node ref="R35" pin="2" pintype="passive"/>
+      <node ref="R38" pin="2" pintype="passive"/>
+      <node ref="R39" pin="2" pintype="passive"/>
+      <node ref="R61" pin="2" pintype="passive"/>
+      <node ref="R64" pin="2" pintype="passive"/>
+      <node ref="R66" pin="2" pintype="passive"/>
+      <node ref="R72" pin="2" pintype="passive"/>
+      <node ref="R8" pin="2" pintype="passive"/>
+      <node ref="R81" pin="2" pintype="passive"/>
+      <node ref="R86" pin="2" pintype="passive"/>
+      <node ref="R92" pin="2" pintype="passive"/>
+      <node ref="R94" pin="2" pintype="passive"/>
+      <node ref="R97" pin="2" pintype="passive"/>
+      <node ref="RV1" pin="3" pinfunction="LO-L_3" pintype="passive"/>
+      <node ref="RV1" pin="6" pinfunction="LO-R_6" pintype="passive"/>
+      <node ref="TH1" pin="2" pinfunction="RET_2" pintype="passive"/>
+      <node ref="TP7" pin="1" pinfunction="PAD_1" pintype="passive"/>
+      <node ref="U10" pin="12" pinfunction="V-_12" pintype="power_in"/>
+      <node ref="U11" pin="2" pinfunction="GND_2" pintype="power_in"/>
+      <node ref="U12" pin="7" pinfunction="GND_7" pintype="power_in"/>
+      <node ref="U13" pin="12" pinfunction="V-_12" pintype="power_in"/>
+      <node ref="U3" pin="4" pinfunction="V-_4" pintype="power_in"/>
+      <node ref="U4" pin="4" pinfunction="GND_4" pintype="power_in"/>
+      <node ref="U5" pin="4" pinfunction="V-_4" pintype="power_in"/>
+      <node ref="U6" pin="2" pinfunction="GND_2" pintype="power_in"/>
+      <node ref="U7" pin="17" pinfunction="EP_17" pintype="power_in"/>
+      <node ref="U7" pin="4" pinfunction="~CE_4" pintype="input"/>
+      <node ref="U7" pin="5" pinfunction="EN2_5" pintype="input"/>
+      <node ref="U7" pin="8" pinfunction="VSS_8" pintype="power_in"/>
+      <node ref="U8" pin="2" pinfunction="GND_2" pintype="power_in"/>
+      <node ref="U9" pin="2" pinfunction="GND_2" pintype="power_in"/>
+    </net>
+    <net code="26" name="/GOOD" class="Default">
+      <node ref="R82" pin="1" pintype="passive"/>
+      <node ref="R83" pin="2" pintype="passive"/>
+      <node ref="R85" pin="1" pintype="passive"/>
+      <node ref="U11" pin="1" pinfunction="~RST_1" pintype="open_collector"/>
+      <node ref="U12" pin="1" pinfunction="~CLR1_1" pintype="input"/>
+      <node ref="U12" pin="13" pinfunction="~CLR2_13" pintype="input"/>
+    </net>
+    <net code="27" name="/HEAT" class="Default">
+      <node ref="C30" pin="1" pintype="passive"/>
+      <node ref="TP8" pin="1" pinfunction="PAD_1" pintype="passive"/>
+      <node ref="U1" pin="5" pinfunction="F+_5" pintype="passive"/>
+      <node ref="U2" pin="5" pinfunction="F+_5" pintype="passive"/>
+      <node ref="U6" pin="5" pinfunction="OUT_5" pintype="power_out"/>
+    </net>
+    <net code="28" name="/HIGH" class="Default">
+      <node ref="R70" pin="2" pintype="passive"/>
+      <node ref="R71" pin="1" pintype="passive"/>
+      <node ref="U10" pin="5" pinfunction="A+_5" pintype="input"/>
+      <node ref="U10" pin="9" pinfunction="C+_9" pintype="input"/>
+    </net>
+    <net code="29" name="/HV" class="Default">
+      <node ref="R63" pin="2" pintype="passive"/>
+      <node ref="R64" pin="1" pintype="passive"/>
+      <node ref="U9" pin="5" pinfunction="SNS_5" pintype="input"/>
+    </net>
+    <net code="30" name="/LA" class="Default">
+      <node ref="C50" pin="1" pintype="passive"/>
+      <node ref="R15" pin="1" pintype="passive"/>
+      <node ref="R40" pin="1" pintype="passive"/>
+      <node ref="U3" pin="1" pinfunction="OUTA_1" pintype="output"/>
+    </net>
+    <net code="31" name="/LAC" class="Default">
+      <node ref="C12" pin="2" pintype="passive"/>
+      <node ref="K1" pin="11" pinfunction="COM1_11" pintype="passive"/>
+      <node ref="R34" pin="1" pintype="passive"/>
+      <node ref="R36" pin="1" pintype="passive"/>
+      <node ref="R74" pin="1" pintype="passive"/>
+      <node ref="R95" pin="1" pintype="passive"/>
+      <node ref="TP3" pin="1" pinfunction="PAD_1" pintype="passive"/>
+    </net>
+    <net code="32" name="/LB" class="Default">
+      <node ref="C5" pin="1" pintype="passive"/>
+      <node ref="R2" pin="1" pintype="passive"/>
+      <node ref="R4" pin="2" pintype="passive"/>
+    </net>
+    <net code="33" name="/LB2" class="Default">
+      <node ref="C51" pin="1" pintype="passive"/>
+      <node ref="R16" pin="1" pintype="passive"/>
+      <node ref="R42" pin="1" pintype="passive"/>
+      <node ref="U3" pin="7" pinfunction="OUTB_7" pintype="output"/>
+    </net>
+    <net code="34" name="/LD" class="Default">
+      <node ref="K1" pin="12" pinfunction="NC1_12" pintype="passive"/>
+      <node ref="R38" pin="1" pintype="passive"/>
+    </net>
+    <net code="35" name="/LED" class="Default">
+      <node ref="D2" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="R25" pin="2" pintype="passive"/>
+    </net>
+    <net code="36" name="/LF" class="Default">
+      <node ref="R32" pin="1" pintype="passive"/>
+      <node ref="TP1" pin="1" pinfunction="PAD_1" pintype="passive"/>
+      <node ref="U1" pin="3" pinfunction="F-_3" pintype="passive"/>
+    </net>
+    <net code="37" name="/LFA" class="Default">
+      <node ref="C50" pin="2" pintype="passive"/>
+      <node ref="R40" pin="2" pintype="passive"/>
+      <node ref="R41" pin="1" pintype="passive"/>
+      <node ref="U3" pin="2" pinfunction="-A_2" pintype="input"/>
+    </net>
+    <net code="38" name="/LFB" class="Default">
+      <node ref="C51" pin="2" pintype="passive"/>
+      <node ref="R42" pin="2" pintype="passive"/>
+      <node ref="R43" pin="1" pintype="passive"/>
+      <node ref="U3" pin="6" pinfunction="-B_6" pintype="input"/>
+    </net>
+    <net code="39" name="/LGRID" class="Default">
+      <node ref="R30" pin="2" pintype="passive"/>
+      <node ref="R36" pin="2" pintype="passive"/>
+      <node ref="U1" pin="4" pinfunction="G1_4" pintype="passive"/>
+    </net>
+    <net code="40" name="/LHP" class="Default">
+      <node ref="J2" pin="T" pinfunction="TIP_T" pintype="passive"/>
+      <node ref="K2" pin="14" pinfunction="NO1_14" pintype="passive"/>
+    </net>
+    <net code="41" name="/LIM" class="Default">
+      <node ref="R23" pin="1" pintype="passive"/>
+      <node ref="U7" pin="12" pinfunction="ILIM_12" pintype="passive"/>
+    </net>
+    <net code="42" name="/LIN" class="Default">
+      <node ref="C3" pin="1" pintype="passive"/>
+      <node ref="J1" pin="T" pinfunction="TIP_T" pintype="passive"/>
+    </net>
+    <net code="43" name="/LISO" class="Default">
+      <node ref="K1" pin="14" pinfunction="NO1_14" pintype="passive"/>
+      <node ref="K2" pin="11" pinfunction="COM1_11" pintype="passive"/>
+    </net>
+    <net code="44" name="/LKA" class="Default">
+      <node ref="C40" pin="1" pintype="passive"/>
+      <node ref="R41" pin="2" pintype="passive"/>
+    </net>
+    <net code="45" name="/LKB" class="Default">
+      <node ref="C41" pin="1" pintype="passive"/>
+      <node ref="R43" pin="2" pintype="passive"/>
+    </net>
+    <net code="46" name="/LOCK" class="Default">
+      <node ref="Q4" pin="1" pinfunction="G_1" pintype="passive"/>
+      <node ref="U12" pin="9" pinfunction="Q2_9" pintype="output"/>
+    </net>
+    <net code="47" name="/LOW" class="Default">
+      <node ref="R71" pin="2" pintype="passive"/>
+      <node ref="R72" pin="1" pintype="passive"/>
+      <node ref="U10" pin="10" pinfunction="D-_10" pintype="input"/>
+      <node ref="U10" pin="6" pinfunction="B-_6" pintype="input"/>
+    </net>
+    <net code="48" name="/LPL" class="Default">
+      <node ref="C34" pin="1" pintype="passive"/>
+      <node ref="C8" pin="1" pintype="passive"/>
+      <node ref="R2" pin="2" pintype="passive"/>
+      <node ref="TP2" pin="1" pinfunction="PAD_1" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="P_1" pintype="passive"/>
+      <node ref="U1" pin="2" pinfunction="G2_2" pintype="passive"/>
+    </net>
+    <net code="49" name="/LSIG" class="Default">
+      <node ref="C8" pin="2" pintype="passive"/>
+      <node ref="R5" pin="1" pintype="passive"/>
+      <node ref="U3" pin="3" pinfunction="+A_3" pintype="input"/>
+      <node ref="U3" pin="5" pinfunction="+B_5" pintype="input"/>
+    </net>
+    <net code="50" name="/LSNS" class="Default">
+      <node ref="C64" pin="1" pintype="passive"/>
+      <node ref="R73" pin="2" pintype="passive"/>
+      <node ref="R74" pin="2" pintype="passive"/>
+      <node ref="U10" pin="4" pinfunction="A-_4" pintype="input"/>
+      <node ref="U10" pin="7" pinfunction="B+_7" pintype="input"/>
+    </net>
+    <net code="51" name="/LSUM" class="Default">
+      <node ref="C12" pin="1" pintype="passive"/>
+      <node ref="R15" pin="2" pintype="passive"/>
+      <node ref="R16" pin="2" pintype="passive"/>
+    </net>
+    <net code="52" name="/LTOP" class="Default">
+      <node ref="C3" pin="2" pintype="passive"/>
+      <node ref="RV1" pin="1" pinfunction="HI-L_1" pintype="passive"/>
+    </net>
+    <net code="53" name="/LW" class="Default">
+      <node ref="R30" pin="1" pintype="passive"/>
+      <node ref="RV1" pin="2" pinfunction="W-L_2" pintype="passive"/>
+    </net>
+    <net code="54" name="/LX" class="Default">
+      <node ref="D1" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="L1" pin="2" pintype="passive"/>
+      <node ref="U4" pin="5" pinfunction="SW_5" pintype="output"/>
+    </net>
+    <net code="55" name="/MID" class="Default">
+      <node ref="C9" pin="1" pintype="passive"/>
+      <node ref="R5" pin="2" pintype="passive"/>
+      <node ref="R6" pin="2" pintype="passive"/>
+      <node ref="R7" pin="2" pintype="passive"/>
+      <node ref="R8" pin="1" pintype="passive"/>
+      <node ref="TP11" pin="1" pinfunction="PAD_1" pintype="passive"/>
+    </net>
+    <net code="56" name="/NEG" class="Default">
+      <node ref="BT1" pin="2" pinfunction="NEG_2" pintype="passive"/>
+      <node ref="C100" pin="2" pintype="passive"/>
+      <node ref="Q7" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="R102" pin="2" pintype="passive"/>
+      <node ref="U14" pin="4" pinfunction="VSS_4" pintype="passive"/>
+    </net>
+    <net code="57" name="/PERMIT" class="Default">
+      <node ref="R62" pin="2" pintype="passive"/>
+      <node ref="U10" pin="1" pinfunction="O2_1" pintype="open_collector"/>
+      <node ref="U10" pin="13" pinfunction="O4_13" pintype="open_collector"/>
+      <node ref="U10" pin="14" pinfunction="O3_14" pintype="open_collector"/>
+      <node ref="U10" pin="2" pinfunction="O1_2" pintype="open_collector"/>
+      <node ref="U13" pin="1" pinfunction="O2_1" pintype="open_collector"/>
+      <node ref="U13" pin="13" pinfunction="O4_13" pintype="open_collector"/>
+      <node ref="U13" pin="14" pinfunction="O3_14" pintype="open_collector"/>
+      <node ref="U13" pin="2" pinfunction="O1_2" pintype="open_collector"/>
+      <node ref="U8" pin="1" pinfunction="~RST_1" pintype="open_collector"/>
+      <node ref="U9" pin="3" pinfunction="~MR_3" pintype="input"/>
+    </net>
+    <net code="58" name="/PG" class="Default">
+      <node ref="Q2" pin="1" pinfunction="G_1" pintype="passive"/>
+      <node ref="Q3" pin="3" pinfunction="D_3" pintype="passive"/>
+      <node ref="R84" pin="2" pintype="passive"/>
+    </net>
+    <net code="59" name="/PKL" class="Default">
+      <node ref="R93" pin="2" pintype="passive"/>
+      <node ref="R94" pin="1" pintype="passive"/>
+      <node ref="R95" pin="2" pintype="passive"/>
+      <node ref="U13" pin="4" pinfunction="A-_4" pintype="input"/>
+      <node ref="U13" pin="7" pinfunction="B+_7" pintype="input"/>
+    </net>
+    <net code="60" name="/PKR" class="Default">
+      <node ref="R96" pin="2" pintype="passive"/>
+      <node ref="R97" pin="1" pintype="passive"/>
+      <node ref="R98" pin="2" pintype="passive"/>
+      <node ref="U13" pin="11" pinfunction="D+_11" pintype="input"/>
+      <node ref="U13" pin="8" pinfunction="C-_8" pintype="input"/>
+    </net>
+    <net code="61" name="/PRE" class="Default">
+      <node ref="F1" pin="2" pinfunction="OUT_2" pintype="passive"/>
+      <node ref="Q10" pin="1" pinfunction="G_1" pintype="passive"/>
+      <node ref="Q9" pin="3" pinfunction="D_3" pintype="passive"/>
+    </net>
+    <net code="62" name="/RA" class="Default">
+      <node ref="C52" pin="1" pintype="passive"/>
+      <node ref="R17" pin="1" pintype="passive"/>
+      <node ref="R44" pin="1" pintype="passive"/>
+      <node ref="U5" pin="1" pinfunction="OUTA_1" pintype="output"/>
+    </net>
+    <net code="63" name="/RAC" class="Default">
+      <node ref="C11" pin="2" pintype="passive"/>
+      <node ref="K1" pin="21" pinfunction="COM2_21" pintype="passive"/>
+      <node ref="R35" pin="1" pintype="passive"/>
+      <node ref="R37" pin="1" pintype="passive"/>
+      <node ref="R76" pin="1" pintype="passive"/>
+      <node ref="R98" pin="1" pintype="passive"/>
+      <node ref="TP6" pin="1" pinfunction="PAD_1" pintype="passive"/>
+    </net>
+    <net code="64" name="/RAW" class="Default">
+      <node ref="C23" pin="1" pintype="passive"/>
+      <node ref="C24" pin="1" pintype="passive"/>
+      <node ref="D1" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="K1" pin="A1" pinfunction="+_A1" pintype="passive"/>
+      <node ref="K2" pin="A1" pinfunction="+_A1" pintype="passive"/>
+      <node ref="R11" pin="1" pintype="passive"/>
+      <node ref="R12" pin="1" pintype="passive"/>
+      <node ref="R14" pin="1" pintype="passive"/>
+      <node ref="R4" pin="1" pintype="passive"/>
+      <node ref="R63" pin="1" pintype="passive"/>
+      <node ref="R67" pin="2" pintype="passive"/>
+      <node ref="R88" pin="2" pintype="passive"/>
+      <node ref="TP9" pin="1" pinfunction="PAD_1" pintype="passive"/>
+    </net>
+    <net code="65" name="/RB" class="Default">
+      <node ref="C15" pin="1" pintype="passive"/>
+      <node ref="R14" pin="2" pintype="passive"/>
+      <node ref="R3" pin="1" pintype="passive"/>
+    </net>
+    <net code="66" name="/RB2" class="Default">
+      <node ref="C53" pin="1" pintype="passive"/>
+      <node ref="R18" pin="1" pintype="passive"/>
+      <node ref="R46" pin="1" pintype="passive"/>
+      <node ref="U5" pin="7" pinfunction="OUTB_7" pintype="output"/>
+    </net>
+    <net code="67" name="/RD" class="Default">
+      <node ref="K1" pin="22" pinfunction="NC2_22" pintype="passive"/>
+      <node ref="R39" pin="1" pintype="passive"/>
+    </net>
+    <net code="68" name="/RF" class="Default">
+      <node ref="R33" pin="1" pintype="passive"/>
+      <node ref="TP4" pin="1" pinfunction="PAD_1" pintype="passive"/>
+      <node ref="U2" pin="3" pinfunction="F-_3" pintype="passive"/>
+    </net>
+    <net code="69" name="/RFA" class="Default">
+      <node ref="C52" pin="2" pintype="passive"/>
+      <node ref="R44" pin="2" pintype="passive"/>
+      <node ref="R45" pin="1" pintype="passive"/>
+      <node ref="U5" pin="2" pinfunction="-A_2" pintype="input"/>
+    </net>
+    <net code="70" name="/RFB" class="Default">
+      <node ref="C53" pin="2" pintype="passive"/>
+      <node ref="R46" pin="2" pintype="passive"/>
+      <node ref="R47" pin="1" pintype="passive"/>
+      <node ref="U5" pin="6" pinfunction="-B_6" pintype="input"/>
+    </net>
+    <net code="71" name="/RG" class="Default">
+      <node ref="Q10" pin="3" pinfunction="D_3" pintype="passive"/>
+      <node ref="Q9" pin="1" pinfunction="G_1" pintype="passive"/>
+      <node ref="R102" pin="1" pintype="passive"/>
+    </net>
+    <net code="72" name="/RGRID" class="Default">
+      <node ref="R31" pin="2" pintype="passive"/>
+      <node ref="R37" pin="2" pintype="passive"/>
+      <node ref="U2" pin="4" pinfunction="G1_4" pintype="passive"/>
+    </net>
+    <net code="73" name="/RHP" class="Default">
+      <node ref="J2" pin="R" pinfunction="RING_R" pintype="passive"/>
+      <node ref="K2" pin="24" pinfunction="NO2_24" pintype="passive"/>
+    </net>
+    <net code="74" name="/RIN" class="Default">
+      <node ref="C6" pin="1" pintype="passive"/>
+      <node ref="J1" pin="R" pinfunction="RING_R" pintype="passive"/>
+    </net>
+    <net code="75" name="/RISO" class="Default">
+      <node ref="K1" pin="24" pinfunction="NO2_24" pintype="passive"/>
+      <node ref="K2" pin="21" pinfunction="COM2_21" pintype="passive"/>
+    </net>
+    <net code="76" name="/RKA" class="Default">
+      <node ref="C42" pin="1" pintype="passive"/>
+      <node ref="R45" pin="2" pintype="passive"/>
+    </net>
+    <net code="77" name="/RKB" class="Default">
+      <node ref="C43" pin="1" pintype="passive"/>
+      <node ref="R47" pin="2" pintype="passive"/>
+    </net>
+    <net code="78" name="/RPL" class="Default">
+      <node ref="C35" pin="1" pintype="passive"/>
+      <node ref="C7" pin="1" pintype="passive"/>
+      <node ref="R3" pin="2" pintype="passive"/>
+      <node ref="TP5" pin="1" pinfunction="PAD_1" pintype="passive"/>
+      <node ref="U2" pin="1" pinfunction="P_1" pintype="passive"/>
+      <node ref="U2" pin="2" pinfunction="G2_2" pintype="passive"/>
+    </net>
+    <net code="79" name="/RSIG" class="Default">
+      <node ref="C7" pin="2" pintype="passive"/>
+      <node ref="R6" pin="1" pintype="passive"/>
+      <node ref="U5" pin="3" pinfunction="+A_3" pintype="input"/>
+      <node ref="U5" pin="5" pinfunction="+B_5" pintype="input"/>
+    </net>
+    <net code="80" name="/RSNS" class="Default">
+      <node ref="C65" pin="1" pintype="passive"/>
+      <node ref="R75" pin="2" pintype="passive"/>
+      <node ref="R76" pin="2" pintype="passive"/>
+      <node ref="U10" pin="11" pinfunction="D+_11" pintype="input"/>
+      <node ref="U10" pin="8" pinfunction="C-_8" pintype="input"/>
+    </net>
+    <net code="81" name="/RSUM" class="Default">
+      <node ref="C11" pin="1" pintype="passive"/>
+      <node ref="R17" pin="2" pintype="passive"/>
+      <node ref="R18" pin="2" pintype="passive"/>
+    </net>
+    <net code="82" name="/RTOP" class="Default">
+      <node ref="C6" pin="2" pintype="passive"/>
+      <node ref="RV1" pin="4" pinfunction="HI-R_4" pintype="passive"/>
+    </net>
+    <net code="83" name="/RUN" class="Default">
+      <node ref="Q3" pin="1" pinfunction="G_1" pintype="passive"/>
+      <node ref="Q4" pin="3" pinfunction="D_3" pintype="passive"/>
+      <node ref="R85" pin="2" pintype="passive"/>
+      <node ref="R86" pin="1" pintype="passive"/>
+    </net>
+    <net code="84" name="/RW" class="Default">
+      <node ref="R31" pin="1" pintype="passive"/>
+      <node ref="RV1" pin="5" pinfunction="W-R_5" pintype="passive"/>
+    </net>
+    <net code="85" name="/SET" class="Default">
+      <node ref="R22" pin="1" pintype="passive"/>
+      <node ref="U7" pin="16" pinfunction="ISET_16" pintype="passive"/>
+    </net>
+    <net code="86" name="/SS" class="Default">
+      <node ref="C27" pin="1" pintype="passive"/>
+      <node ref="U4" pin="8" pinfunction="SS_8" pintype="input"/>
+    </net>
+    <net code="87" name="/SWRAW" class="Default">
+      <node ref="C80" pin="1" pintype="passive"/>
+      <node ref="C81" pin="1" pintype="passive"/>
+      <node ref="R80" pin="1" pintype="passive"/>
+      <node ref="R83" pin="1" pintype="passive"/>
+      <node ref="R87" pin="1" pintype="passive"/>
+      <node ref="R89" pin="2" pintype="passive"/>
+      <node ref="U11" pin="3" pinfunction="~MR_3" pintype="input"/>
+      <node ref="U11" pin="6" pinfunction="VDD_6" pintype="power_in"/>
+      <node ref="U12" pin="10" pinfunction="~PRE2_10" pintype="input"/>
+      <node ref="U12" pin="14" pinfunction="VCC_14" pintype="power_in"/>
+      <node ref="U12" pin="2" pinfunction="D1_2" pintype="input"/>
+      <node ref="U12" pin="4" pinfunction="~PRE1_4" pintype="input"/>
+    </net>
+    <net code="88" name="/SYS" class="Default">
+      <node ref="C22" pin="1" pintype="passive"/>
+      <node ref="Q2" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="R25" pin="1" pintype="passive"/>
+      <node ref="R84" pin="1" pintype="passive"/>
+      <node ref="SW1" pin="1" pinfunction="IN_1" pintype="passive"/>
+      <node ref="U7" pin="10" pinfunction="OUT_10" pintype="power_out"/>
+      <node ref="U7" pin="11" pinfunction="OUT_11" pintype="passive"/>
+      <node ref="U7" pin="6" pinfunction="EN1_6" pintype="input"/>
+    </net>
+    <net code="89" name="/TMR" class="Default">
+      <node ref="R24" pin="1" pintype="passive"/>
+      <node ref="U7" pin="14" pinfunction="TMR_14" pintype="passive"/>
+    </net>
+    <net code="90" name="/TOP" class="Default">
+      <node ref="R90" pin="2" pintype="passive"/>
+      <node ref="R91" pin="1" pintype="passive"/>
+      <node ref="U13" pin="5" pinfunction="A+_5" pintype="input"/>
+      <node ref="U13" pin="9" pinfunction="C+_9" pintype="input"/>
+    </net>
+    <net code="91" name="/TS" class="Default">
+      <node ref="TH1" pin="1" pinfunction="NTC_1" pintype="passive"/>
+      <node ref="U7" pin="1" pinfunction="TS_1" pintype="input"/>
+    </net>
+    <net code="92" name="/UV" class="Default">
+      <node ref="R60" pin="2" pintype="passive"/>
+      <node ref="R61" pin="1" pintype="passive"/>
+      <node ref="U8" pin="5" pinfunction="SNS_5" pintype="input"/>
+    </net>
+    <net code="93" name="/VBUS" class="Default">
+      <node ref="C20" pin="1" pintype="passive"/>
+      <node ref="J3" pin="A4" pinfunction="V_A4" pintype="power_out"/>
+      <node ref="J3" pin="A9" pinfunction="V_A9" pintype="passive"/>
+      <node ref="J3" pin="B4" pinfunction="V_B4" pintype="passive"/>
+      <node ref="J3" pin="B9" pinfunction="V_B9" pintype="passive"/>
+      <node ref="U7" pin="13" pinfunction="IN_13" pintype="power_in"/>
+    </net>
+    <net code="94" name="/VIN" class="Default">
+      <node ref="C25" pin="1" pintype="passive"/>
+      <node ref="C26" pin="1" pintype="passive"/>
+      <node ref="C29" pin="1" pintype="passive"/>
+      <node ref="C60" pin="1" pintype="passive"/>
+      <node ref="C61" pin="1" pintype="passive"/>
+      <node ref="C63" pin="1" pintype="passive"/>
+      <node ref="C82" pin="1" pintype="passive"/>
+      <node ref="L1" pin="1" pintype="passive"/>
+      <node ref="Q2" pin="3" pinfunction="D_3" pintype="passive"/>
+      <node ref="R60" pin="1" pintype="passive"/>
+      <node ref="R62" pin="1" pintype="passive"/>
+      <node ref="R65" pin="1" pintype="passive"/>
+      <node ref="R70" pin="1" pintype="passive"/>
+      <node ref="R73" pin="1" pintype="passive"/>
+      <node ref="R75" pin="1" pintype="passive"/>
+      <node ref="R90" pin="1" pintype="passive"/>
+      <node ref="R93" pin="1" pintype="passive"/>
+      <node ref="R96" pin="1" pintype="passive"/>
+      <node ref="U10" pin="3" pinfunction="V+_3" pintype="power_in"/>
+      <node ref="U13" pin="3" pinfunction="V+_3" pintype="power_in"/>
+      <node ref="U4" pin="3" pinfunction="EN_3" pintype="input"/>
+      <node ref="U4" pin="6" pinfunction="IN_6" pintype="power_in"/>
+      <node ref="U4" pin="7" pinfunction="FREQ_7" pintype="input"/>
+      <node ref="U6" pin="1" pinfunction="IN_1" pintype="power_in"/>
+      <node ref="U6" pin="3" pinfunction="EN_3" pintype="input"/>
+      <node ref="U8" pin="3" pinfunction="~MR_3" pintype="input"/>
+      <node ref="U8" pin="6" pinfunction="VDD_6" pintype="power_in"/>
+      <node ref="U9" pin="6" pinfunction="VDD_6" pintype="power_in"/>
+    </net>
+    <net code="95" name="/VM" class="Default">
+      <node ref="R101" pin="2" pintype="passive"/>
+      <node ref="U14" pin="6" pinfunction="VM_6" pintype="passive"/>
+    </net>
+    <net code="96" name="unconnected-(J3-DM-PadA7)" class="Default">
+      <node ref="J3" pin="A7" pinfunction="DM_A7" pintype="passive+no_connect"/>
+    </net>
+    <net code="97" name="unconnected-(J3-DM-PadB7)" class="Default">
+      <node ref="J3" pin="B7" pinfunction="DM_B7" pintype="passive+no_connect"/>
+    </net>
+    <net code="98" name="unconnected-(J3-DP-PadA6)" class="Default">
+      <node ref="J3" pin="A6" pinfunction="DP_A6" pintype="passive+no_connect"/>
+    </net>
+    <net code="99" name="unconnected-(J3-DP-PadB6)" class="Default">
+      <node ref="J3" pin="B6" pinfunction="DP_B6" pintype="passive+no_connect"/>
+    </net>
+    <net code="100" name="unconnected-(J3-SBU-PadA8)" class="Default">
+      <node ref="J3" pin="A8" pinfunction="SBU_A8" pintype="passive+no_connect"/>
+    </net>
+    <net code="101" name="unconnected-(J3-SBU-PadB8)" class="Default">
+      <node ref="J3" pin="B8" pinfunction="SBU_B8" pintype="passive+no_connect"/>
+    </net>
+    <net code="102" name="unconnected-(K2-NC1-Pad12)" class="Default">
+      <node ref="K2" pin="12" pinfunction="NC1_12" pintype="passive+no_connect"/>
+    </net>
+    <net code="103" name="unconnected-(K2-NC2-Pad22)" class="Default">
+      <node ref="K2" pin="22" pinfunction="NC2_22" pintype="passive+no_connect"/>
+    </net>
+    <net code="104" name="unconnected-(U6-NC-Pad4)" class="Default">
+      <node ref="U6" pin="4" pinfunction="NC_4" pintype="passive+no_connect"/>
+    </net>
+    <net code="105" name="unconnected-(U7-ITERM-Pad15)" class="Default">
+      <node ref="U7" pin="15" pinfunction="ITERM_15" pintype="passive+no_connect"/>
+    </net>
+    <net code="106" name="unconnected-(U7-~PG-Pad7)" class="Default">
+      <node ref="U7" pin="7" pinfunction="~PG_7" pintype="open_collector+no_connect"/>
+    </net>
+    <net code="107" name="unconnected-(U8-CT-Pad4)" class="Default">
+      <node ref="U8" pin="4" pinfunction="CT_4" pintype="passive+no_connect"/>
+    </net>
+    <net code="108" name="unconnected-(U11-CT-Pad4)" class="Default">
+      <node ref="U11" pin="4" pinfunction="CT_4" pintype="passive+no_connect"/>
+    </net>
+    <net code="109" name="unconnected-(U12-~Q1-Pad6)" class="Default">
+      <node ref="U12" pin="6" pinfunction="~Q1_6" pintype="output+no_connect"/>
+    </net>
+    <net code="110" name="unconnected-(U12-~Q2-Pad8)" class="Default">
+      <node ref="U12" pin="8" pinfunction="~Q2_8" pintype="output+no_connect"/>
+    </net>
+    <net code="111" name="unconnected-(U14-NC-Pad1)" class="Default">
+      <node ref="U14" pin="1" pinfunction="NC_1" pintype="passive+no_connect"/>
+    </net>
+  </nets>
+</export>

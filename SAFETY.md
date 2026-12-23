@@ -1,6 +1,9 @@
 # Safety boundary
 
-E03/P05 is an **unpowered fit study**, not a released lithium product. Keep F1 open. No USB, live cells, real valves in plastic gauges or headphones. F1 does not isolate USB. Do not use unidentified storage cells. Require qualified independent lithium and thermal review and [all E03 gates](electronics/E03/) before powered use.
+E04/P06 is an **unpowered fit study**, not a released lithium product. Keep F1 open. No USB, live cells, real valves in plastic gauges or headphones. F1 does not isolate USB. Do not use unidentified storage cells. Require qualified independent lithium and thermal review and [all E04 gates](electronics/E04/) before powered use.
+
+
+[Previous revision E03](electronics/E03/) · [P05](mechanical/P05/) — protected-cell study only.
 
 ## Earlier revisions
 
