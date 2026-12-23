@@ -1,0 +1,1 @@
+{"name":"jan6418-slim-viewer","private":true,"version":"0.1.0","scripts":{"build":"node build.cjs"},"dependencies":{"three":"0.170.0","esbuild":"0.25.5"}}
