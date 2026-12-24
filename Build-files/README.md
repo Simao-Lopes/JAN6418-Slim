@@ -1,18 +1,14 @@
-# JAN6418 Slim · E07 board / P09 enclosure
+# JAN6418 Slim · E08 two-layer PCB / P09 enclosure
 
 Simão Lopes’s original JAN6418 headphone amplifier, developed further with AI assistance.
 
-**Print for unpowered fit only. Do not order the board, assemble, charge or listen.** The [protection study](../electronics/E07/PILOT.md) shows the new physical break suppresses the stuck-reed fault only with sufficient opening time. Timing is not physically verified. Leave F1 open. No cell or USB. Earlier revisions below are historical, not alternatives.
+**[Download the two-layer bare PCB ZIP](../Build-files/JAN6418E08-2L.zip)** · [KiCad, CAM checks and simulation](../electronics/E08/) · [SMT pricing files](../Build-files/E08-JLC-quote/)
 
-|Purpose|Matching files|
-|---|---|
-|Fit trial|[Case](../Build-files/Slim-P09-case.3mf) · [Gauges](../Build-files/Slim-P09-gauges.3mf) · [Collars](../Build-files/Slim-P09-collars.3mf) · [Switch map and instructions](../mechanical/P09/)|
-|JLCPCB pricing only|[Board ZIP](../Build-files/Slim-E07-bare-PCB.zip) · [SMT BOM](../Build-files/E07-JLC-quote/both-BOM.csv) · [CPL](../Build-files/E07-JLC-quote/both-CPL.csv) · [Exclusions and via fill](../Build-files/E07-JLC-quote/)|
-|Engineering|[KiCad, checks and simulation](../electronics/E07/) · Nominal audio B; system not rated|
+142 × 52 mm, 1.6 mm FR-4, 1 oz proposed. Check the four mounting cutouts and confirm U7 backside tenting with the fabricator. E07 is four-layer; do not use its files for E08.
 
-### E07 upload alternative · bare PCB only
+**Unpowered prototype only.** Leave F1 open; no battery, USB or headphones. Interlock timing and lithium protection still require independent review. [Fault study](../electronics/E07/PILOT.md)
 
-If the original stalls, try [JAN6418E07.zip](JAN6418E07.zip) alone. Fresh KiCad 10.0.8 export with aperture macros disabled and short Protel names. Same board, absolute origin and drill commands. No paste or assembly files. Gerbonara detected nine graphics and 233 plated / five nonplated drill features; G90 placement warning and expected absent paste. Front and back reviewed in Chromium, not GerbView or vendor CAM. Check 142 × 52 mm, GTL/G1/G2/GBL, four circular GM1 cutouts and ten plated slots. [U7 fill and cap requirements](E07-JLC-quote/#design-review-not-factory-instructions) unchanged. No vendor upload or power approval.
+[Case](../Build-files/Slim-P09-case.3mf) · [Gauges](../Build-files/Slim-P09-gauges.3mf) · [Collars](../Build-files/Slim-P09-collars.3mf) · [Switch map](../mechanical/P09/) · [Archived E07](../electronics/E07/)
 
 ## Archive
 
