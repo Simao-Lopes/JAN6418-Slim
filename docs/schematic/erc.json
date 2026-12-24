@@ -1,0 +1,77 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-24T18:20:56",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.8",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/a4e27baf-5c47-5f99-9fa3-abdcbd57b162",
+            "violations": []
+        },
+        {
+            "path": "/2 · USB and charger/",
+            "uuid_path": "/a4e27baf-5c47-5f99-9fa3-abdcbd57b162/02c022b7-8216-5149-90d5-1ca1e31fbde1",
+            "violations": []
+        },
+        {
+            "path": "/3 · Cell interface/",
+            "uuid_path": "/a4e27baf-5c47-5f99-9fa3-abdcbd57b162/0e7a039a-59be-534d-beb5-32f56f2f9c94",
+            "violations": []
+        },
+        {
+            "path": "/4 · Power rails/",
+            "uuid_path": "/a4e27baf-5c47-5f99-9fa3-abdcbd57b162/52af8a2f-53ec-5748-91b3-c511f5b469d0",
+            "violations": []
+        },
+        {
+            "path": "/5 · Left audio/",
+            "uuid_path": "/a4e27baf-5c47-5f99-9fa3-abdcbd57b162/da7a4e04-4cbc-52bd-90e2-3ea37a73ec40",
+            "violations": []
+        },
+        {
+            "path": "/6 · Right audio/",
+            "uuid_path": "/a4e27baf-5c47-5f99-9fa3-abdcbd57b162/ea4177cf-b0ce-5840-97de-a648edfb4fbc",
+            "violations": []
+        },
+        {
+            "path": "/7 · Fault sensing/",
+            "uuid_path": "/a4e27baf-5c47-5f99-9fa3-abdcbd57b162/af9f85da-513a-5455-9e00-24739a46c442",
+            "violations": []
+        },
+        {
+            "path": "/8 · Headphone isolation/",
+            "uuid_path": "/a4e27baf-5c47-5f99-9fa3-abdcbd57b162/7d2966fe-0989-5d20-8c77-885e6d92efe5",
+            "violations": []
+        },
+        {
+            "path": "/9 · Power control and latch/",
+            "uuid_path": "/a4e27baf-5c47-5f99-9fa3-abdcbd57b162/8d3a1bad-773f-5b39-ba9c-f32648fbe047",
+            "violations": []
+        }
+    ],
+    "source": "Slim-readable.kicad_sch"
+}

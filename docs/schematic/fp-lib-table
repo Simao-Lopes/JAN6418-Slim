@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "JAN") (type "KiCad") (uri "${KIPRJMOD}/../../electronics/E08/JAN.pretty") (options "") (descr "Frozen E08 footprints"))
+)

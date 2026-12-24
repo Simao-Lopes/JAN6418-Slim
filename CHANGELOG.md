@@ -1,5 +1,13 @@
 # Changes
 
+## E08 / P09 · documentation refactor
+
+- Replaced stacked historical README/build/download/safety narratives with a short current entry point and dedicated guides. Preserved the previous text behind an archive index.
+- Added a nine-page editable KiCad circuit redraw, vector PDF, circuit walkthrough and page previews. Signal flow, feedback, split amplifier sections, relay contacts and the latch chain are now drawn explicitly.
+- Verified all 176 physical references, 479 numbered pins, component values/footprints and net connectivity against frozen E08. Fresh KiCad 10.0.8 ERC: zero violations under inherited rules.
+- Added new images from the existing P09 STEP; separated styling concept from actual CAD and current rectangular E08 CAM views.
+- Kept 637 tracked engineering/mechanical/packaged files unchanged from `dfe6113`. No PCB, Gerber, case plate, vendor session or order was changed.
+
 ## E02 / P03 · engineering preview
 
 - Added amplifier UV cutoff, switched logic feed, armed fault memory, peak window and second series relay. No listening release.

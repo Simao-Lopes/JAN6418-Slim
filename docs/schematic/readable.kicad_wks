@@ -1,0 +1,6 @@
+(kicad_wks (version 20220228) (generator pl_editor)
+ (setup (textsize 1.2 1.2) (linewidth 0.15) (textlinewidth 0.15) (left_margin 8) (right_margin 8) (top_margin 6) (bottom_margin 5))
+ (line (name "Footer rule") (start 0 7 lbcorner) (end 0 7 rbcorner) (linewidth 0.15))
+ (tbtext "JAN6418 Slim | E08 documentation D1 | Simao Lopes" (name "Credit") (pos 0 3 lbcorner) (font (size 1.2 1.2)) (justify left))
+ (tbtext "Sheet ${#} / ${##}" (name "Page") (pos 0 3 rbcorner) (font (size 1.2 1.2)) (justify right))
+)

@@ -1,32 +1,30 @@
-# JAN6418 Slim · E08 two-layer PCB / P09 enclosure
+# Safety and readiness
 
-Simão Lopes’s original JAN6418 headphone amplifier, developed further with AI assistance.
+[Home](README.md) · [Build guide](BUILD.md)
 
-**[Download the two-layer bare PCB ZIP](Build-files/JAN6418E08-2L.zip)** · [KiCad, CAM checks and simulation](electronics/E08/) · [SMT pricing files](Build-files/E08-JLC-quote/)
+**PCB fabrication is not powered-use approval.** The owner has reported submitting the PCB for fabrication. No physical board, assembled unit, battery, thermal behaviour or listening performance has been verified here.
 
-142 × 52 mm, 1.6 mm FR-4, 1 oz proposed. Check the four mounting cutouts and confirm U7 backside tenting with the fabricator. E07 is four-layer; do not use its files for E08.
+## Current boundary
 
-**Unpowered prototype only.** Leave F1 open; no battery, USB or headphones. Interlock timing and lithium protection still require independent review. [Fault study](electronics/E07/PILOT.md)
+- Keep **F1 open**. Do not bridge it to try the amplifier.
+- Keep **USB, a live cell and headphones disconnected**. F1 alone does not isolate USB power.
+- Use inert gauges for enclosure trials. Rigid printed spacers are not live-glass supports.
+- Do not use an unidentified or damaged stored cell, or assume compatibility from “18650” size alone.
 
-[Case](Build-files/Slim-P09-case.3mf) · [Gauges](Build-files/Slim-P09-gauges.3mf) · [Collars](Build-files/Slim-P09-collars.3mf) · [Switch map](mechanical/P09/) · [Archived E07](electronics/E07/)
+## What still needs independent review
 
-## Archive
+| Area | Remaining work |
+|---|---|
+| Battery access | Verify the P09 SW4 series contact, both reed circuits, actual break-before-terminal movement, bounce, wear and failure cases. The board netlist cannot validate the harness. |
+| Residual charge and insertion | The [E07 fault study](electronics/E07/PILOT.md), which also applies to the unchanged E08 circuit, is a conditional improvement—not a proven safe bound. |
+| Charging and cell protection | Verify cell chemistry/rating/condition, reverse insertion, bidirectional protection, NTC contact, charger operation and fault response. |
+| Headphone isolation | Verify DC of both polarities, relay timing/contact faults, startup, brownout, shutdown and output transients with dummy loads. |
+| Heat and mechanics | Inspect hidden solder joints, closed-case temperatures, insulation, holder forces, screws, glass support and retained magnets. |
 
-**E06 review only. No assembly release.** [Current design and faults](electronics/E06/). P07 lacks switch hardware.
+A qualified independent electronics/lithium-safety reviewer is required before battery operation. Start engineering validation with a current-limited simulator, resistive loads and agreed stop limits. **Never inject faults with a live lithium cell.**
 
-## Previous revisions
+## What the repository checks establish
 
-# Safety boundary
+KiCad rules checks, netlist equivalence, simulations, CAD clearance checks and vendor Gerber import are separate pieces of evidence. None is a physical measurement, certification or production sign-off. [Engineering record](electronics/E08/README.md) · [Documentation-only redraw verification](docs/schematic/README.md).
 
-E05/P07 is an **unpowered fit study**, not a released lithium product. Keep F1 open. No USB, live cells, real valves in plastic gauges or headphones. F1 does not isolate USB. Do not use unidentified storage cells. Require qualified independent lithium and thermal review and [all E05 gates](electronics/E05/) before powered use.
-
-
-[Older revision E03](electronics/E03/) · [P05](mechanical/P05/) — protected-cell study only.
-
-## Earlier revisions
-
-P01, P02 and P03 are inert shape studies. Neither E01 nor E02 is approved for fabrication, powering, charging or listening. [Open issues and bench prerequisites](BUILD.md). Use only the printed gauges, with no energy source. Keep all loose pieces away from children. Do not fit glass in the rigid printed saddles. No real holder, contacts, strain relief, latches, validated thermal material or electrical insulation system is provided.
-
-E02, like E01, expects a keyed protected pack with a temperature sensor. An unknown stored 18650 is not that pack. Never adapt any bay to charge a loose cell or bypass its mechanical blocker. A future design requires known cell chemistry, ratings and condition, qualified contacts, reverse-insertion protection, short/overcurrent and over/undervoltage protection, positive retention, temperature sensing at the cell, charger and shutdown verification. Qualified independent Li-ion and thermal review is required before battery use.
-
-Use a current-limited battery simulator and dummy loads for future qualified engineering validation. Resolve relay timing, both polarities of DC, contact failure, abrupt rail collapse, repeated faults and insertion transients before any headphone testing. Do not fault-test with a live lithium cell. No fabrication or listening approval is implied by these files.
+These boundaries were retained during the documentation cleanup; they are not new changes to the manufactured PCB.
