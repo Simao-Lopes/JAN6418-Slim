@@ -2,6 +2,8 @@
 
 **Engineering review only. No powered build.** Simão Lopes’s V3 with AI-assisted corrections. [Schematic](checks/schematic.pdf) · [Board](Slim-E07.kicad_pcb) · [Design BOM](BOM-review.csv) · [Pricing files](../../Build-files/E07-JLC-quote/) · [Prior design](../E05/)
 
+[P08 hatch trial](../../mechanical/P08/) · [F1 and common-fault results](PROTECTION.md). The seats are modeled; switch operation is not proven.
+
 ### E07 correction • do not order E06
 
 The E06 BOM named [PMEG2010AEH](https://assets.nexperia.com/documents/data-sheet/PMEG2010AEH.pdf) (SOD123F) on a smaller SOD323F land pattern. E07 retains copper and selects [PMEG2010AEJ,115](https://assets.nexperia.com/documents/data-sheet/PMEG2010AEJ.pdf) ([C552818](https://jlcpcb.com/partdetail/C552818), SC-90). Tables 1–2: pad 1 cathode RAW, pad 2 anode LX; 20 V reverse, 1 A subject to solder-point temperature. This fixes the package designation. Confirm land dimensions, switching spikes, repetitive current and thermal limits with the actual boost stage. The rerun audio and interlock models do not simulate D1 switching.

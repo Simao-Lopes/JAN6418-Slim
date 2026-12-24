@@ -16,6 +16,11 @@ codes=dict(zip('BQ24074RGTR SRN6045TA-3R3Y 1N4148W AO3401A SN74HCS74PWR AO3400A'
 # Numbered surface pads on E07, duplicate thermal-pad numbers counted once.
 pins={'SOT-23':3,'TSSOP-14':14,'SOT-23-6':6,'SOIC-8':8,'VQFN-16-1EP':17,'SOT-23-5':5,'TSSOP-8':8,'DSE6':6,'USB':16}
 codes.update({'PMEG2010AEJ':'C552818','TPS61085PWR':'C13505','TLV75518PDBVR':'C2877863','TPS3808EG01DBVR':'C33144197'})
+catalog={}
+for entry in read(out/'Catalog.csv'):
+    for designator in entry['References'].split(','):
+        assert designator not in catalog
+        catalog[designator]=entry
 parts={};skip=[]
 for row in read(src/'BOM-review.csv'):
     refs=row['References'].split();assert len(refs)==int(row['Qty'])
@@ -40,7 +45,14 @@ for row in read(src/'BOM-review.csv'):
         if pkg=='0805' and spec=='1% 125 mW min':code={'10k':'C17414','100':'C17408','1k':'C17513'}.get(v,'')
         if pkg=='0805' and spec.startswith('X7R 25 V minimum'):code={'100n':'C1711','10n':'C1710'}.get(v,'')
         if pkg in ('0805','1206') and ref[0] in 'RC':comment=comment.split(' min')[0]+'; '+spec.split(';',1)[1].strip() if ';' in spec else comment
+        if ref in catalog:
+            entry=catalog.pop(ref)
+            assert not code and entry['Requirement']==comment and entry['Package']==pkg,ref
+            code=entry['Code']
+            if ref=='D2':comment='APTD2012LCGCK green LED'
+        assert ref=='J3' or (code.startswith('C') and code[1:].isdigit()),ref
         parts[ref]=((comment,pkg,code),[ref,f'{x:.6f}',f'{y:.6f}',side,f'{angle%360:.3f}'],pins.get(pkg,2),spec)
+assert not catalog
 assert set(parts).isdisjoint(x[0] for x in skip) and len(parts)+len(skip)==len(pl)
 save('Excluded.csv',['Reference','Value','Reason'],skip+[['J3','USB4105','Mixed mount; only included in plus-USB']])
 save('Review.csv',['Reference','Comment','Package','Part page','Restrictions'],[[r,k[0],k[1],'https://jlcpcb.com/partdetail/'+k[2] if k[2] else '',s] for r,(k,p,n,s) in parts.items()])
