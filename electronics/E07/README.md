@@ -2,7 +2,7 @@
 
 **Engineering review only. No powered build.** Simão Lopes’s V3 with AI-assisted corrections. [Schematic](checks/schematic.pdf) · [Board](Slim-E07.kicad_pcb) · [Design BOM](BOM-review.csv) · [Pricing files](../../Build-files/E07-JLC-quote/) · [Prior design](../E05/)
 
-[P08 hatch trial](../../mechanical/P08/) · [F1 and common-fault results](PROTECTION.md). The seats are modeled; switch operation is not proven.
+[P09 physical break and changed SW2 wiring](../../mechanical/P09/) · [Latest timing simulation](PILOT.md) · [Earlier P08 failure](PROTECTION.md). The results below describe the board without the new external pilot.
 
 ### E07 correction • do not order E06
 

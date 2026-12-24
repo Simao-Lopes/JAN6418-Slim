@@ -1,12 +1,12 @@
-# JAN6418 Slim · E07 board / P08 enclosure
+# JAN6418 Slim · E07 board / P09 enclosure
 
 Simão Lopes’s original JAN6418 headphone amplifier, developed further with AI assistance.
 
-**Print for unpowered fit only. Do not order the board, assemble, charge or listen.** The [protection study](../electronics/E07/PROTECTION.md) found a reverse-current fault the fuse cannot be relied on to stop. Leave F1 open. No cell or USB. Earlier revisions below are historical, not alternatives.
+**Print for unpowered fit only. Do not order the board, assemble, charge or listen.** The [protection study](../electronics/E07/PILOT.md) shows the new physical break suppresses the stuck-reed fault only with sufficient opening time. Timing is not physically verified. Leave F1 open. No cell or USB. Earlier revisions below are historical, not alternatives.
 
 |Purpose|Matching files|
 |---|---|
-|Fit trial|[Case](../Build-files/Slim-P08-case.3mf) · [Gauges](../Build-files/Slim-P08-gauges.3mf) · [Collars](../Build-files/Slim-P08-collars.3mf) · [Switch map and instructions](../mechanical/P08/)|
+|Fit trial|[Case](../Build-files/Slim-P09-case.3mf) · [Gauges](../Build-files/Slim-P09-gauges.3mf) · [Collars](../Build-files/Slim-P09-collars.3mf) · [Switch map and instructions](../mechanical/P09/)|
 |JLCPCB pricing only|[Board ZIP](../Build-files/Slim-E07-bare-PCB.zip) · [SMT BOM](../Build-files/E07-JLC-quote/both-BOM.csv) · [CPL](../Build-files/E07-JLC-quote/both-CPL.csv) · [Exclusions and via fill](../Build-files/E07-JLC-quote/)|
 |Engineering|[KiCad, checks and simulation](../electronics/E07/) · Nominal audio B; system not rated|
 

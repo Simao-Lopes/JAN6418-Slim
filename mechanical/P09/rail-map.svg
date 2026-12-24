@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" font-family="Segoe UI, sans-serif" fill="#eef4f7">
+<rect width="960" height="500" rx="18" fill="#101e2b"/>
+<text x="38" y="46" font-size="25" font-weight="bold">P09   /   Sliding hatch · top view through lid</text>
+<text x="38" y="78" font-size="17" fill="#abd2d8">Fixed contacts in cyan   •   Lid magnets in gold   •   Nominal centers, mm</text>
+<path d="M654 109H868l-15 -8m15 8-15 8" stroke="#ebbc6a" stroke-width="3" fill="none"/><text x="462" y="115" font-size="18">Open toward USB</text>
+<g transform="translate(175 138) scale(10 -10)">
+<rect x="-8.05" y="-24.85" width="77.1" height="20.7" rx="2" fill="#30475a"/>
+<rect x="-2.25" y="-23.75" width="65.5" height="18.5" rx="3" fill="#436278"/>
+<path d="M17.81 -2.65H58.19 M-2.19 -26.35H38.19" stroke="#75e4da" stroke-width=".45"/>
+<g fill="#75e4da"><rect x="31.65" y="-3.55" width="12.7" height="1.8" rx=".9"/><rect x="11.65" y="-27.25" width="12.7" height="1.8" rx=".9"/></g>
+<g fill="#ebbc6a"><rect x="36" y="-5.15" width="4" height="2" rx=".7"/><rect x="16" y="-25.85" width="4" height="2" rx=".7"/></g></g>
+<path d="M52 258H79 M52 308H79" stroke="#75e4da" stroke-width="6"/><path d="M80 243V323" stroke="#ebbc6a" stroke-width="5"/><text x="40" y="227" font-size="18">SW4</text><g font-size="18"><text x="175" y="154">SW3 · X 38</text><text x="600" y="410">SW2 · X 18</text><text x="480" y="275" font-size="23" text-anchor="middle">Inert gauge only</text><text x="480" y="307" text-anchor="middle">No cell, USB or F1</text><text x="480" y="465" text-anchor="middle" fill="#75e4da">DRIVE  —  SW4  —  reed A  —  LINK  —  reed B  —  SINK</text></g></svg>
