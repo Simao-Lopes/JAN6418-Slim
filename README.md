@@ -4,6 +4,8 @@ Simão Lopes’s original JAN6418 headphone amplifier, developed further with AI
 
 **[Download the two-layer bare PCB ZIP](Build-files/JAN6418E08-2L.zip)** · [KiCad, CAM checks and simulation](electronics/E08/) · [SMT pricing files](Build-files/E08-JLC-quote/)
 
+**JLCPCB live upload verified for both E08 (2 layers) and E07 (4 layers):** correct dimensions and rendered previews. [Screenshots and exact-file checksums](Build-files/JLCPCB-validation/). This verifies import, not manufacturing or powered-use approval.
+
 142 × 52 mm, 1.6 mm FR-4, 1 oz proposed. Check the four mounting cutouts and confirm U7 backside tenting with the fabricator. E07 is four-layer; do not use its files for E08.
 
 **Unpowered prototype only.** Leave F1 open; no battery, USB or headphones. Interlock timing and lithium protection still require independent review. [Fault study](electronics/E07/PILOT.md)
