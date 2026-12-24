@@ -10,6 +10,10 @@ Simão Lopes’s original JAN6418 headphone amplifier, developed further with AI
 |JLCPCB pricing only|[Board ZIP](../Build-files/Slim-E07-bare-PCB.zip) · [SMT BOM](../Build-files/E07-JLC-quote/both-BOM.csv) · [CPL](../Build-files/E07-JLC-quote/both-CPL.csv) · [Exclusions and via fill](../Build-files/E07-JLC-quote/)|
 |Engineering|[KiCad, checks and simulation](../electronics/E07/) · Nominal audio B; system not rated|
 
+### E07 upload alternative · bare PCB only
+
+If the original stalls, try [JAN6418E07.zip](JAN6418E07.zip) alone. Fresh KiCad 10.0.8 export with aperture macros disabled and short Protel names. Same board, absolute origin and drill commands. No paste or assembly files. Gerbonara detected nine graphics and 233 plated / five nonplated drill features; G90 placement warning and expected absent paste. Front and back reviewed in Chromium, not GerbView or vendor CAM. Check 142 × 52 mm, GTL/G1/G2/GBL, four circular GM1 cutouts and ten plated slots. [U7 fill and cap requirements](E07-JLC-quote/#design-review-not-factory-instructions) unchanged. No vendor upload or power approval.
+
 ## Archive
 
 # E06 · review only
