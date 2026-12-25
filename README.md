@@ -3,7 +3,7 @@
 A portable stereo headphone amplifier built around **two horizontal JAN6418 valves**, one replaceable 18650 and USB-C charging. Designed by **Simão Lopes**, developed further with AI assistance.
 
 ![JAN6418 Slim design concept](docs/images/design-concept.png)
-*Styling concept—not a photograph or the final enclosure geometry. [Current P09 CAD](docs/images/p09-closed.png).*
+*Styling concept—not a photograph. [P09 CAD](docs/images/p09-closed.png).*
 
 ## Start here
 
@@ -17,7 +17,7 @@ A portable stereo headphone amplifier built around **two horizontal JAN6418 valv
 ## Current design
 
 - **PCB:** E08, two copper layers, 142 × 52 mm. E07 is the preserved four-layer alternative.
-- **Enclosure:** P09, with a fixed PCB-mounted battery holder and sliding access hatch.
+- **Enclosure:** Keep the P09 tray. [P10 print repair](mechanical/P10/README.md) replaces the fragile grilles and hatch with a matching upper shell and thicker slide. Test fit only.
 - **Audio:** JAN6418 stages followed by parallel OPA1688 sections, coupling capacitors and two isolation relays.
 - **Power:** designed for USB-C 5 V and a single 4.2 V-charge Li-ion 18650. Not every 18650 is compatible.
 

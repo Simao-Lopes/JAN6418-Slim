@@ -2,7 +2,11 @@
 
 [Home](../README.md) · [Build guide](../BUILD.md) · [Schematic PDF](../docs/schematic/Slim-readable.pdf)
 
-## Current set: E08 / P09
+## Case repair · P10
+
+[Print samples first](Slim-P10-test.3mf) → [Upper + door](Slim-P10-repair.3mf) · [Instructions](../mechanical/P10/README.md). Reuse the P09 tray. Unpowered fit only.
+
+## E08 board / original P09 set
 
 | File | Purpose |
 |---|---|

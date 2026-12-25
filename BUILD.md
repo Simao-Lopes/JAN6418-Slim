@@ -1,5 +1,7 @@
 # Build guide
 
+**Before printing:** [P10 replacement upper and door](mechanical/P10/README.md) address the P09 print failures. Keep the P09 tray. The P09 latch and contact assembly below do not apply to P10. Unpowered fit only.
+
 [Home](README.md) · [Downloads](Build-files/README.md) · [Circuit](docs/circuit.md)
 
 This guide applies to the **E08 board and P09 enclosure**. Check the revision printed on the delivered PCB against the ZIP used for your order. E07 is a four-layer alternative; do not mix revision-specific assembly files.
